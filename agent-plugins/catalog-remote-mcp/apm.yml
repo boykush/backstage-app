@@ -1,6 +1,6 @@
 # Written from plugin.json and mcp.json by boykush/workflows' agent-plugins.yml; edit those.
 name: "catalog-remote-mcp"
-version: "0.2.0"
+version: "0.3.0"
 description: "Remote MCP server for the catalog of boykush's repositories and the relations that cross them, and the skill for writing its entities and TechDocs. Ask which repositories a change reaches without restating the server or the conventions in each one."
 author: "boykush"
 dependencies:
