@@ -1,0 +1,88 @@
+lockfile_version: '1'
+apm_version: 0.35.0
+dependencies:
+- repo_url: _local/catalog-remote-mcp
+  name: catalog-remote-mcp
+  version: 0.2.0
+  package_type: skill_bundle
+  deployed_files:
+  - .agents/skills/catalog-entity
+  - .agents/skills/catalog-entity/SKILL.md
+  - .claude/skills/catalog-entity
+  - .claude/skills/catalog-entity/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/catalog-entity/SKILL.md: sha256:f0ae813299899965717f3e9b7cf269f4df4f4f0b305989d7126d49acf60d80d5
+    .claude/skills/catalog-entity/SKILL.md: sha256:f0ae813299899965717f3e9b7cf269f4df4f4f0b305989d7126d49acf60d80d5
+  source: local
+  local_path: ./agent-plugins/catalog-remote-mcp
+  content_hash: sha256:e89c3bd0993f89860eb1ef0fb5b9bc8f5ab31a8824151843a8fe2c4066e398d2
+deployments:
+- kind: project-relative
+  target: claude
+  value: .claude/skills/catalog-entity
+  runtime: null
+  scope: project
+  owners:
+  - ./agent-plugins/catalog-remote-mcp
+  active_owner: ./agent-plugins/catalog-remote-mcp
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/catalog-entity/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./agent-plugins/catalog-remote-mcp
+  active_owner: ./agent-plugins/catalog-remote-mcp
+  content_hash: sha256:f0ae813299899965717f3e9b7cf269f4df4f4f0b305989d7126d49acf60d80d5
+- kind: project-relative
+  target: codex
+  value: .agents/skills/catalog-entity
+  runtime: null
+  scope: project
+  owners:
+  - ./agent-plugins/catalog-remote-mcp
+  active_owner: ./agent-plugins/catalog-remote-mcp
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/catalog-entity/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - ./agent-plugins/catalog-remote-mcp
+  active_owner: ./agent-plugins/catalog-remote-mcp
+  content_hash: sha256:f0ae813299899965717f3e9b7cf269f4df4f4f0b305989d7126d49acf60d80d5
+- kind: uri
+  target: mcp
+  value: catalog
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:73bd04c523479d4b954cc515a75714d793fa7279ee7857f264a2aa02fddc07ce
+- kind: uri
+  target: mcp
+  value: catalog
+  runtime: codex
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:08ee15db46ac49b98840a61b38f17a3c708c439be679b12d12cac347e8120581
+mcp_servers:
+- catalog
+mcp_configs:
+  catalog:
+    name: catalog
+    transport: http
+    registry: false
+    url: https://catalog-mcp.boykush.com/mcp
+mcp_target_servers:
+  claude:
+  - catalog
+  codex:
+  - catalog
+mcp_config_provenance:
+  catalog: catalog-remote-mcp

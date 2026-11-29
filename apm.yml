@@ -1,0 +1,13 @@
+name: backstage-app
+version: 0.1.0
+description: Agent config for working in this repository
+targets:
+  - claude
+  - codex
+# apm install generates .mcp.json, .codex/config.toml, .claude/skills/ and .agents/skills/ from
+# this file; edit the sources, not the generated files.
+dependencies:
+  apm:
+    # The plugin this repository ships, taken from here as the same package its consumers get.
+    - ./agent-plugins/catalog-remote-mcp
+  mcp: []

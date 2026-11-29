@@ -1,7 +1,7 @@
 # This repository's entities in boykush's Backstage catalog, found on main by its
 # GitHub discovery (boykush/infrastructure-as-code's applications/backstage/).
 # How an entity is written — which edges to draw, what a tag means — is set in
-# boykush/github-management's AGENTS.md and the comments atop its catalog/ files.
+# the skill catalog-entity of agent-plugins/catalog-remote-mcp/.
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
@@ -56,7 +56,8 @@ kind: AiResource
 metadata:
   name: catalog-remote-mcp
   description: >-
-    catalog-mcp への参照を1つ持つだけの plugin（Agent Plugins の形）。apm が読む `apm.yml` を隣に生成して持つ
+    catalog-mcp への参照と、entity と TechDocs の書き方を持つ skill を束ねた plugin（Agent Plugins の形）。apm が
+    読む `apm.yml` を隣に生成して持つ
   links:
     - url: https://backstage.boykush.com/catalog/default/api/catalog-mcp
       title: MCP サーバー（catalog-mcp）
@@ -66,4 +67,18 @@ spec:
   lifecycle: production
   owner: user:boykush
   system: repo-governance
-  skills: []
+  skills:
+    - airesource:catalog-entity
+---
+apiVersion: backstage.io/v1alpha1
+kind: AiResource
+metadata:
+  name: catalog-entity
+  description: catalog の entity と TechDocs を書くときの決まり
+  annotations:
+    backstage.io/source-location: url:https://github.com/boykush/backstage-app/tree/main/agent-plugins/catalog-remote-mcp/skills/catalog-entity/
+spec:
+  type: skill
+  lifecycle: production
+  owner: user:boykush
+  system: repo-governance

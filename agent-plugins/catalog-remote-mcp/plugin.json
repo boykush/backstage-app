@@ -3,7 +3,7 @@
   "author": {
     "name": "boykush"
   },
-  "description": "Remote MCP server for the catalog of boykush's repositories and the relations that cross them. Ask which repositories a change reaches without restating the server in each one.",
+  "description": "Remote MCP server for the catalog of boykush's repositories and the relations that cross them, and the skill for writing its entities and TechDocs. Ask which repositories a change reaches without restating the server or the conventions in each one.",
   "name": "catalog-remote-mcp",
-  "version": "0.1.0"
+  "version": "0.2.0"
 }
