@@ -57,7 +57,14 @@
     "prismjs@npm:~1.27.0": "^1.30.0",
     "@azure/msal-node@npm:^6.0.0": "^7.1.0",
     "basic-ftp@npm:^5.0.2": "^6.2.1",
-    "mockttp@npm:^3.13.0": "^4.6.5"
+    "mockttp@npm:^3.13.0": "^4.6.5",
+    "cross-spawn": "^7.1.2",
+    "tar": "^8.0.2",
+    "ws": "^8.23.0",
+    "http-proxy-middleware@npm:^2.0.0": "^2.0.12",
+    "http-proxy-middleware@npm:^2.0.6": "^2.0.12",
+    "http-proxy-middleware@npm:^2.0.9": "^2.0.12",
+    "http-proxy-middleware@npm:*": "^4.2.2"
   },
   "dependenciesMeta": {
     "better-sqlite3": {
