@@ -1,5 +1,5 @@
 [tools]
-node = "24.22.3"
+node = "24.24.0"
 # Scans the image in CI (.github/workflows/image.yml) before it is pushed.
 trivy = "0.76.2"
 
