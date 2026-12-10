@@ -99,25 +99,6 @@ app:
 organization:
   name: My Company
 
-# Local example for Cost Insights; the deployed values live in infrastructure-as-code.
-costInsights:
-  engineerCost: 200000
-  products:
-    doksNodePool:
-      name: DOKS node pool
-    awsKms:
-      name: AWS KMS
-
-costFormulas:
-  - product: doksNodePool
-    entity: resource:default/doks-cluster
-    unitPrice: 24
-    quantity: 1
-  - product: awsKms
-    entity: resource:default/aws-kms
-    unitPrice: 1
-    quantity: 4
-
 backend:
   # Used for enabling authentication, secret is shared by all backend plugins
   # See https://backstage.io/docs/auth/service-to-service-auth for
