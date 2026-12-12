@@ -34,7 +34,7 @@
     "@backstage/plugin-search-backend-module-techdocs": "^0.4.19",
     "@backstage/plugin-techdocs-backend": "^2.4.0",
     "app": "link:../app",
-    "better-sqlite3": "^12.0.0",
+    "better-sqlite3": "^13.0.0",
     "pg": "^8.11.3"
   },
   "devDependencies": {
