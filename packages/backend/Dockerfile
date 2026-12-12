@@ -3,14 +3,14 @@
 #
 # Before building this image, be sure to have run the following commands in the repo root:
 #
-# yarn install --immutable
-# yarn tsc
-# yarn build:backend
+# pnpm install --frozen-lockfile
+# pnpm tsc
+# pnpm build:backend
 #
-# Host build steps (yarn install, yarn build:backend) must use the same
+# Host build steps (pnpm install, pnpm build:backend) must use the same
 # Node version as the FROM image below. Mismatched versions break native modules.
 #
-# Once the commands have been run, you can build the image using `yarn build-image`
+# Once the commands have been run, you can build the image using `pnpm build-image`
 #
 # Alternatively, there is also a multi-stage Dockerfile documented here:
 # https://backstage.io/docs/deployment/docker#multi-stage-build
@@ -38,7 +38,7 @@ RUN python3 -m venv "$VIRTUAL_ENV" && \
     pip install --no-cache-dir -r /tmp/techdocs-requirements.txt && \
     rm /tmp/techdocs-requirements.txt
 
-# Nothing below runs npm: installs go through yarn, and native modules build with the
+# Nothing below runs npm: installs go through pnpm, and native modules build with the
 # node-gyp in the app's own dependencies. The npm the base image ships would only carry
 # its bundled dependencies, and their vulnerabilities, into the running image.
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
@@ -51,22 +51,25 @@ USER node
 # If this occurs, then ensure BuildKit is enabled (`DOCKER_BUILDKIT=1`) so the app dir is correctly created as `node`.
 WORKDIR /app
 
-# Copy files needed by Yarn
-COPY --chown=node:node .yarn ./.yarn
-COPY --chown=node:node .yarnrc.yml ./
 COPY --chown=node:node backstage.json ./
+
+# pnpm refuses a lockfile whose patches it cannot read.
+COPY --chown=node:node patches ./patches
 
 # This switches many Node.js dependencies to production mode.
 ENV NODE_ENV=production
 
-# Copy repo skeleton first, to avoid unnecessary docker cache invalidation.
-# The skeleton contains the package.json of each package in the monorepo,
-# and along with yarn.lock and the root package.json, that's enough to run yarn install.
-COPY --chown=node:node yarn.lock package.json packages/backend/dist/skeleton.tar.gz ./
-RUN tar xzf skeleton.tar.gz && rm skeleton.tar.gz
+# The manifests come from the source, not from the skeleton.tar.gz the build makes: that one drops
+# the app's dependencies, which --frozen-lockfile rejects. They are copied ahead of the bundle so
+# a code change doesn't repeat the install.
+COPY --chown=node:node pnpm-lock.yaml pnpm-workspace.yaml package.json ./
+COPY --chown=node:node packages/app/package.json ./packages/app/
+COPY --chown=node:node packages/backend/package.json ./packages/backend/
 
-RUN --mount=type=cache,target=/home/node/.cache/yarn,sharing=locked,uid=1000,gid=1000 \
-    yarn workspaces focus --all --production && rm -rf "$(yarn cache clean)"
+# corepack fetches the pnpm that packageManager names and checks it against the hash there.
+RUN --mount=type=cache,target=/home/node/pnpm-store,sharing=locked,uid=1000,gid=1000 \
+    corepack pnpm install --filter backend --prod --frozen-lockfile --store-dir /home/node/pnpm-store && \
+    rm -rf /home/node/.cache/node/corepack
 
 # This will include the examples, if you don't need these simply remove this line
 COPY --chown=node:node examples ./examples

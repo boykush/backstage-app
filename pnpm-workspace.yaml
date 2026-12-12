@@ -1,0 +1,66 @@
+packages:
+  - packages/*
+  - plugins/*
+
+# corepack already picks and verifies the version in packageManager. pnpm doing it too would add
+# a second YAML document to the lockfile, which scanners that read only the first take for all of it.
+pmOnFail: ignore
+
+# The app build imports these from the root whether or not the app declares them: they are the
+# libraries Backstage shares with plugins loaded at runtime.
+publicHoistPattern:
+  - '@emotion/react'
+  - '@material-ui/styles'
+  - '@mui/material'
+
+# Dependencies' install scripts stay off unless named here, and an unlisted one fails the install.
+allowBuilds:
+  # The native binding. Without it the app starts and never becomes ready.
+  better-sqlite3: true
+  # The app builds and runs without these.
+  '@parcel/watcher': false
+  '@scarf/scarf': false
+  '@swc/core': false
+  '@tree-sitter-grammars/tree-sitter-yaml': false
+  core-js: false
+  core-js-pure: false
+  cpu-features: false
+  esbuild: false
+  keytar: false
+  protobufjs: false
+  ssh2: false
+  tls-impersonate: false
+  tree-sitter: false
+  tree-sitter-json: false
+  unrs-resolver: false
+
+# Wait out the window in which a compromised release is usually found and pulled.
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  # A monorepo release has to move together, and versions in it name each other.
+  - '@backstage/*'
+
+# Refuse a version published with weaker evidence of origin than the ones before it.
+trustPolicy: no-downgrade
+# 30 days. Older versions often predate provenance, and a takeover is found well before that.
+trustPolicyIgnoreAfter: 43200
+
+overrides:
+  '@yarnpkg/core': 4.9.3
+  '@types/react': ^18
+  '@types/react-dom': ^18
+  undici@7.29.0: ^7.30.0
+  prismjs@~1.27.0: ^1.30.0
+  '@azure/msal-node@^6.0.0': ^7.1.0
+  basic-ftp@^5.0.2: ^6.2.1
+  mockttp@^3.13.0: ^4.6.5
+  cross-spawn: ^7.1.2
+  tar: ^8.0.2
+  ws: ^8.23.0
+  http-proxy-middleware@^2.0.0: ^2.0.12
+  '@types/http-proxy-middleware>http-proxy-middleware': ^4.2.2
+
+# The backend build calls yarn and copies yarn.lock by name. The exact version is deliberate: a
+# bump fails the install until someone checks that the patch still fits.
+patchedDependencies:
+  '@backstage/cli-module-build@0.1.10': patches/@backstage__cli-module-build@0.1.10.patch
