@@ -60,6 +60,12 @@ overrides:
   ws: ^8.23.0
   http-proxy-middleware@^2.0.0: ^2.0.12
   '@types/http-proxy-middleware>http-proxy-middleware': ^4.2.2
+  # Backstage still reaches these through @octokit/rest 19 (@backstage/integration, backend-defaults)
+  # and through glob, ts-morph and typescript-estree, and Dependabot cannot raise them there.
+  '@octokit/request@<8.4.1': ^8.4.1
+  '@octokit/request-error@<5.1.1': ^5.1.1
+  '@octokit/plugin-paginate-rest@<9.2.2': ^9.2.2
+  'minimatch@>=7.0.0 <11.0.8': ^11.0.8
 
 # The backend build calls yarn and copies yarn.lock by name. The exact version is deliberate: a
 # bump fails the install until someone checks that the patch still fits.
