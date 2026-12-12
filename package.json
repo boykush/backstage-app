@@ -7,9 +7,9 @@
   },
   "scripts": {
     "start": "backstage-cli repo start",
-    "build:backend": "yarn workspace backend build",
+    "build:backend": "pnpm --filter backend build",
     "build:all": "backstage-cli repo build --all",
-    "build-image": "yarn workspace backend build-image",
+    "build-image": "pnpm --filter backend build-image",
     "tsc": "tsc",
     "tsc:full": "tsc --skipLibCheck false --incremental false",
     "clean": "backstage-cli repo clean",
@@ -42,34 +42,13 @@
     "@jest/environment-jsdom-abstract": "~30.5.0",
     "@playwright/test": "^1.32.3",
     "@types/jest": "^30.0.0",
+    "@types/node": "^24.0.0",
+    "@types/webpack-env": "^1.18.8",
     "jest": "~30.5.0",
     "jsdom": "^27.1.0",
     "node-gyp": "^13.1.0",
     "prettier": "^2.3.2",
     "typescript": "~5.9.0"
-  },
-  "resolutions": {
-    "@yarnpkg/core": "4.9.3",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "adm-zip@npm:0.6.0": "0.6.1",
-    "undici@npm:7.29.0": "^7.30.0",
-    "prismjs@npm:~1.27.0": "^1.30.0",
-    "@azure/msal-node@npm:^6.0.0": "^7.1.0",
-    "basic-ftp@npm:^5.0.2": "^6.2.1",
-    "mockttp@npm:^3.13.0": "^4.6.5",
-    "cross-spawn": "^7.1.2",
-    "tar": "^8.0.2",
-    "ws": "^8.23.0",
-    "http-proxy-middleware@npm:^2.0.0": "^2.0.12",
-    "http-proxy-middleware@npm:^2.0.6": "^2.0.12",
-    "http-proxy-middleware@npm:^2.0.9": "^2.0.12",
-    "http-proxy-middleware@npm:*": "^4.2.2"
-  },
-  "dependenciesMeta": {
-    "better-sqlite3": {
-      "built": true
-    }
   },
   "prettier": "@backstage/cli/config/prettier",
   "lint-staged": {
@@ -81,5 +60,5 @@
       "prettier --write"
     ]
   },
-  "packageManager": "yarn@4.19.0"
+  "packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369"
 }

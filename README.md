@@ -8,7 +8,7 @@ boykush の catalog を出す Backstage の app。`@backstage/create-app` が作
 
 - `packages/backend/src/index.ts` に `@backstage/plugin-catalog-backend-module-ai-model` を足し、AiResource kind を使えるようにしている。
 - `packages/backend/src/index.ts` に `@backstage/plugin-catalog-backend-module-github` を足し、各 repo の `catalog-info.yaml` を GitHub Discovery で取り込めるようにしている。
-- `package.json` の `resolutions` で `@yarnpkg/core` を `4.9.1` に固定している。無いと `yarn install` が `got-npm-11.8.2-*.patch` の ENOENT で落ちる（[backstage/backstage#35964](https://github.com/backstage/backstage/issues/35964)）。upstream が直したら外す。
+- パッケージ管理を Yarn から pnpm に替えている。Backstage の CLI は Yarn 前提で、backend の build が `yarn` と `yarn.lock` を名指しするので、`patches/` の patch で読み替える。supply chain 対策の設定と版の上書きは `pnpm-workspace.yaml` が持つ。
 - `packages/backend/Dockerfile` に Python と MkDocs（`techdocs-requirements.txt`）を足している。TechDocs を backend の中で build するため（cluster の Pod には Docker が無い）。
 - `packages/app/package.json` に `backstage-plugin-techdocs-addon-mermaid` を足し、TechDocs の mermaid の図をブラウザで描くようにしている。`app.packages: all` が依存から見つけるので、`App.tsx` には書かない。
 - `agent-plugins/` に [Agent Plugins](https://agent-plugins.org/specification) の形の plugin を置き、この repo から配る。中身は各 plugin の `plugin.json` が持つ。`plugins/` は Backstage の plugin の workspace（`package.json` の `workspaces`）なので使わない。
@@ -18,12 +18,12 @@ boykush の catalog を出す Backstage の app。`@backstage/create-app` が作
 
 ```sh
 mise install
-yarn install
-yarn start
+pnpm install
+pnpm start
 ```
 
-yarn 本体は `.yarn/releases/` に同梱されている（`.yarnrc.yml` の `yarnPath`）。`yarn` を PATH に置くのは、`mise.toml` が有効にする corepack。
+`pnpm` を PATH に置くのは、`mise.toml` が有効にする corepack。版は `package.json` の `packageManager` が hash 付きで持つ。
 
 ## 更新
 
-依存は `yarn backstage-cli versions:bump` で上げる。create-app の雛形の変化は自動では入らないので、[upgrade-helper](https://backstage.github.io/upgrade-helper/) で版の間の差分を見て取り込む。
+依存は Renovate の PR で上げる。`backstage-cli versions:bump` は `yarn.lock` を読むので使えない。create-app の雛形の変化は自動では入らないので、[upgrade-helper](https://backstage.github.io/upgrade-helper/) で版の間の差分を見て取り込む。

@@ -3,7 +3,7 @@ node = "24.24.0"
 # Scans the image in CI (.github/workflows/image.yml) before it is pushed.
 trivy = "0.77.0"
 
-# corepack puts `yarn` on PATH and reads its version from packageManager, so the
+# corepack puts `pnpm` on PATH and reads its version from packageManager, so the
 # version is not written a third time here.
 [settings]
 node.corepack = true

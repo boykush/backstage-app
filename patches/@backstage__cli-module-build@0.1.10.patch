@@ -1,0 +1,22 @@
+diff --git a/dist/lib/packager/createDistWorkspace.cjs.js b/dist/lib/packager/createDistWorkspace.cjs.js
+index 52beb65759f0d06225154faceb95bf0fdbadbc33..64e6e4ef940175860113254a723adb7968214ade 100644
+--- a/dist/lib/packager/createDistWorkspace.cjs.js
++++ b/dist/lib/packager/createDistWorkspace.cjs.js
+@@ -116,7 +116,7 @@ async function createDistWorkspace(packageNames, options = {}) {
+       await cliNode.runConcurrentTasks({
+         items: customBuild,
+         worker: async ({ name, dir, args }) => {
+-          await cliCommon.run(["yarn", "run", "build", ...args || []], {
++          await cliCommon.run(["pnpm", "run", "build", ...args || []], {
+             cwd: dir,
+             onStdout: prefixLogFunc(`${name}: `, logger.log),
+             onStderr: prefixLogFunc(`${name}: `, logger.warn)
+@@ -132,7 +132,7 @@ async function createDistWorkspace(packageNames, options = {}) {
+     Boolean(options.enableFeatureDetection),
+     logger
+   );
+-  const files = options.files ?? ["yarn.lock", "package.json"];
++  const files = options.files ?? ["pnpm-lock.yaml", "pnpm-workspace.yaml", "package.json"];
+   for (const file of files) {
+     const src = typeof file === "string" ? file : file.src;
+     const dest = typeof file === "string" ? file : file.dest;
