@@ -66,8 +66,16 @@ overrides:
   '@octokit/request-error@<5.1.1': ^5.1.1
   '@octokit/plugin-paginate-rest@<9.2.2': ^9.2.2
   'minimatch@>=7.0.0 <11.0.8': ^11.0.8
+  # Only @material-table/core (Backstage's tables) and build tooling still ask for these, and no
+  # uuid before 11.1.1 is fixed. material-table's one call is patched to the named export below.
+  'uuid@<11.1.1': ^11.1.1
+  # @backstage/plugin-techdocs-node loads the Swift client for a publisher this app never uses,
+  # and that client pulls in file-type 16. The stand-in keeps the require working without it.
+  '@trendyol-js/openstack-swift-sdk': link:./stubs/openstack-swift-sdk
 
 # The backend build calls yarn and copies yarn.lock by name. The exact version is deliberate: a
 # bump fails the install until someone checks that the patch still fits.
 patchedDependencies:
   '@backstage/cli-module-build@0.1.10': patches/@backstage__cli-module-build@0.1.10.patch
+  # uuid 11 has no default export; the table's row keys come from the named v4 instead.
+  '@material-table/core@3.2.5': patches/@material-table__core@3.2.5.patch
