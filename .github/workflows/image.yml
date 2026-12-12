@@ -64,8 +64,9 @@ jobs:
 
       # pnpm runs a build script only for packages pnpm-workspace.yaml allows, and without
       # its native binding better-sqlite3 lets the app start and never become ready.
+      # Run from the backend, the only place pnpm lets it be required.
       - name: Open the database
-        run: docker run --rm "${IMAGE}:main" node -e "require('better-sqlite3')(':memory:')"
+        run: docker run --rm --workdir /app/packages/backend "${IMAGE}:main" node -e "require('better-sqlite3')(':memory:')"
 
       # Scanned before the push, so a build carrying a fixable HIGH or CRITICAL never
       # reaches GHCR. --ignore-unfixed leaves out what no upgrade can fix yet.
