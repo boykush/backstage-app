@@ -8,6 +8,7 @@ boykush の catalog を出す Backstage の app。`@backstage/create-app` が作
 
 - `packages/backend/src/index.ts` に `@backstage/plugin-catalog-backend-module-ai-model` を足し、AiResource kind を使えるようにしている。
 - `packages/backend/src/index.ts` に `@backstage/plugin-catalog-backend-module-github` を足し、各 repo の `catalog-info.yaml` を GitHub Discovery で取り込めるようにしている。
+- 雛形の plugin のうち、catalog を読むだけのこの app に要らないものを外している（scaffolder、catalog-import、notifications、signals、proxy、設定を backend に保存する user-settings）。画面の設定はブラウザに残る。
 - パッケージ管理を Yarn から pnpm に替えている。Backstage の CLI は Yarn 前提で、backend の build が `yarn` と `yarn.lock` を名指しするので、`patches/` の patch で読み替える。supply chain 対策の設定と版の上書きは `pnpm-workspace.yaml` が持つ。
 - `packages/backend/Dockerfile` に Python と MkDocs（`techdocs-requirements.txt`）を足している。TechDocs を backend の中で build するため（cluster の Pod には Docker が無い）。
 - `packages/app/package.json` に `backstage-plugin-techdocs-addon-mermaid` を足し、TechDocs の mermaid の図をブラウザで描くようにしている。`app.packages: all` が依存から見つけるので、`App.tsx` には書かない。
