@@ -67,9 +67,11 @@ COPY --chown=node:node packages/app/package.json ./packages/app/
 COPY --chown=node:node packages/backend/package.json ./packages/backend/
 
 # corepack fetches the pnpm that packageManager names and checks it against the hash there.
+# Neither its copy nor pnpm's registry metadata is needed at runtime, and the image scan takes
+# strings in that metadata for secrets.
 RUN --mount=type=cache,target=/home/node/pnpm-store,sharing=locked,uid=1000,gid=1000 \
     corepack pnpm install --filter backend --prod --frozen-lockfile --store-dir /home/node/pnpm-store && \
-    rm -rf /home/node/.cache/node/corepack
+    rm -rf /home/node/.cache
 
 # This will include the examples, if you don't need these simply remove this line
 COPY --chown=node:node examples ./examples
