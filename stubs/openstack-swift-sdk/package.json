@@ -1,0 +1,8 @@
+{
+  "name": "@trendyol-js/openstack-swift-sdk",
+  "version": "0.0.0",
+  "description": "Stand-in for the OpenStack Swift client that @backstage/plugin-techdocs-node loads. This app publishes TechDocs locally and never talks to Swift; the real client drags in file-type 16, which has an open advisory.",
+  "private": true,
+  "license": "Apache-2.0",
+  "main": "index.js"
+}

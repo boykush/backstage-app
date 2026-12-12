@@ -55,6 +55,8 @@ COPY --chown=node:node backstage.json ./
 
 # pnpm refuses a lockfile whose patches it cannot read.
 COPY --chown=node:node patches ./patches
+# A local stand-in that pnpm-workspace.yaml points a dependency at; the install needs it.
+COPY --chown=node:node stubs ./stubs
 
 # This switches many Node.js dependencies to production mode.
 ENV NODE_ENV=production
