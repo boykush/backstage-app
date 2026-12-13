@@ -76,6 +76,9 @@ importers:
 
   packages/app:
     dependencies:
+      '@backstage-community/plugin-tech-insights':
+        specifier: ^1.5.0
+        version: 1.5.0(68af2714ba83350f2eb30a4dbe0463a2)
       '@backstage/cli':
         specifier: ^0.36.7
         version: 0.36.8(0888ea1c441e98b3c86da57f9b433234)
@@ -182,9 +185,30 @@ importers:
 
   packages/backend:
     dependencies:
+      '@backstage-community/plugin-tech-insights-backend':
+        specifier: ^3.1.0
+        version: 3.1.0(@swc/core@1.16.18(@swc/helpers@0.5.23))(@types/node@24.19.2)(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage-community/plugin-tech-insights-backend-module-jsonfc':
+        specifier: ^0.10.0
+        version: 0.10.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage-community/plugin-tech-insights-node':
+        specifier: ^2.9.0
+        version: 2.9.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
       '@backstage/backend-defaults':
         specifier: ^0.19.0
         version: 0.19.1(@types/node@24.19.2)(better-sqlite3@12.11.1)(supports-color@8.1.1)
+      '@backstage/backend-plugin-api':
+        specifier: ^1.12.0
+        version: 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-client':
+        specifier: ^1.16.4
+        version: 1.16.4
+      '@backstage/catalog-model':
+        specifier: ^1.10.3
+        version: 1.10.3
+      '@backstage/integration':
+        specifier: ^2.3.0
+        version: 2.3.0(supports-color@8.1.1)
       '@backstage/plugin-app-backend':
         specifier: ^0.5.19
         version: 0.5.20(@types/express@4.17.25)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
@@ -206,6 +230,9 @@ importers:
       '@backstage/plugin-catalog-backend-module-logs':
         specifier: ^0.1.27
         version: 0.1.28(@types/json-schema@7.0.15)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/plugin-catalog-node':
+        specifier: ^3.0.0
+        version: 3.0.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
       '@backstage/plugin-kubernetes-backend':
         specifier: ^0.21.12
         version: 0.21.15(@types/express@4.17.25)(better-sqlite3@12.11.1)(debug@4.4.3(supports-color@8.1.1))(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
@@ -704,8 +731,43 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
+  '@backstage-community/plugin-tech-insights-backend-module-jsonfc@0.10.0':
+    resolution: {integrity: sha512-KsTAN8wQ0MeMAzwPJYcofKZ1ijXHxtCn3pdA2kLUwPlYdTbHc2ibirU3lMyo7Hhpq/i28Pq2fIJJQZV1Up6tSw==}
+
+  '@backstage-community/plugin-tech-insights-backend@3.1.0':
+    resolution: {integrity: sha512-EZa4/k+XiC0lWNH6rec5Z3jbNaxOzQPIbOmwlV2kOoPkZS1u+O/QNQviKl20Q63Femln1LT9ZyJ2jTm7ujDO+Q==}
+
+  '@backstage-community/plugin-tech-insights-common@0.11.0':
+    resolution: {integrity: sha512-deknUuN57fi4uOxiSgTeKBtcUWxob6wgNnpJ1dY3M4z2c9z1L1zMxI7hQd3lYOnoXiZjb1eOCmuWCEjq1v0g3A==}
+
+  '@backstage-community/plugin-tech-insights-node@2.9.0':
+    resolution: {integrity: sha512-0NYhonXBrlBgNpUWh77lhDjIUgxvry1ypfhp203mwlb/scQupxk998wr9bMrgV8teRHYP7gJNP+ppH82Y9Me9A==}
+
+  '@backstage-community/plugin-tech-insights-react@1.7.0':
+    resolution: {integrity: sha512-4BGpkzRJJS651wh3YKDRuFiP5uPRo9GGUxZTcsKtwi67CiOVPSMMHaC93zyseN3CbK/AYcF6VvuWwBKvCZMXwQ==}
+    peerDependencies:
+      react: ^16.13.1 || ^17.0.0 || ^18.0.0
+
+  '@backstage-community/plugin-tech-insights@1.5.0':
+    resolution: {integrity: sha512-JHRvUJ3YCgYxpGtYm8f2e/L0WqK5T3BVF9k1TMQ0/w80HzbnJXr40aOCXrlhaWwacURrXGoYarW1wcHAc+ZrLQ==}
+    peerDependencies:
+      react: ^16.13.1 || ^17.0.0 || ^18.0.0
+      react-dom: ^16.13.1 || ^17.0.0 || ^18.0.0
+      react-router-dom: 6.0.0-beta.0 || ^6.3.0
+
   '@backstage/backend-app-api@1.9.0':
     resolution: {integrity: sha512-tmwHh2jgFTEVOcBKVtdUk26Ut2+rtWj+yACT8p7yXz1ooPEYnaSRvOU0qMHayCI5I5fiEdfxfwQl9bU1WwnYNA==}
+
+  '@backstage/backend-defaults@0.17.9':
+    resolution: {integrity: sha512-umtte568q70BYG842OCtUiq4u940sTDw2Mh0TGC6OyROgkuF0Dew2VQM4/7X5iodDkBvhzxqkqdBkGri+OsazA==}
+    peerDependencies:
+      '@google-cloud/cloud-sql-connector': ^1.4.0
+      better-sqlite3: ^12.0.0
+    peerDependenciesMeta:
+      '@google-cloud/cloud-sql-connector':
+        optional: true
+      better-sqlite3:
+        optional: true
 
   '@backstage/backend-defaults@0.19.1':
     resolution: {integrity: sha512-nqykKU1qpaimlad+lS+MrN9A5LIUrO0kfQN05IARHIHo8UgRJb/Mcor12WBbTmoc92fASXdFuVa9y9Y0Y5O4zw==}
@@ -875,6 +937,17 @@ packages:
       '@types/react':
         optional: true
 
+  '@backstage/core-compat-api@0.5.16':
+    resolution: {integrity: sha512-7+nWwNO0x07Rkz2gUxHGJ+J2E9nIzMXm3JK4PeF1LXhKGchZxkhUoCXqMSVZME7mImdeydGUazL9Oz1szNWy1A==}
+    peerDependencies:
+      '@types/react': ^18
+      react: ^17.0.0 || ^18.0.0
+      react-dom: ^17.0.0 || ^18.0.0
+      react-router-dom: ^6.30.2
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+
   '@backstage/core-compat-api@0.6.0':
     resolution: {integrity: sha512-x9m+HFM+VEDtUVG6pBFVsElSJoI1dGofv+zsAeRdrW+qgtO2iSZOWOTfsRzDgp4MaCvUMhhc586uUo3uKVMdxQ==}
     peerDependencies:
@@ -922,6 +995,9 @@ packages:
   '@backstage/eslint-plugin@0.3.4':
     resolution: {integrity: sha512-oGmq4sySvsPC37E5oW5eE1TKhxnQCd+NNJTQ2ejnZjf4cRY+q8FHtMq8N14M4mPTfDZkDYfdNOW3+CzbZ7i/Cg==}
 
+  '@backstage/filter-predicates@0.1.5':
+    resolution: {integrity: sha512-7XDex+ztLRDEDk0esmh9N2JFQUSPiJd79rEg1Lv0tSJXlEfJdu/+pfGRTG6VSCrZJOphI+/KO1LhOi/lt/n9kw==}
+
   '@backstage/filter-predicates@0.2.1':
     resolution: {integrity: sha512-NT4YMhvnD3xpsOwdVC6+G4gKIQPf/uUpyVxgJYMoUlKSPzMnyH24sN9r/FNa6tegYi910AacIwfBNukVBxSSzw==}
 
@@ -953,6 +1029,17 @@ packages:
       '@types/react': ^18
       react: ^18.0.0
       react-dom: ^18.0.0
+      react-router-dom: ^6.30.2
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+
+  '@backstage/frontend-plugin-api@0.18.2':
+    resolution: {integrity: sha512-7Xr4OkAHe54gExrgCiUhfavs/J3ijB5Od4hvCD5MjYYhSotjf7dAi2MMo/tZ/FKkt7Z2x37RPiJ/IHvR9XleQw==}
+    peerDependencies:
+      '@types/react': ^18
+      react: ^17.0.0 || ^18.0.0
+      react-dom: ^17.0.0 || ^18.0.0
       react-router-dom: ^6.30.2
     peerDependenciesMeta:
       '@types/react':
@@ -1033,6 +1120,17 @@ packages:
 
   '@backstage/plugin-app-node@0.1.51':
     resolution: {integrity: sha512-T9YWmEH69FUSz1NNadr9RmRfCJcJpHH9Iw0wyWwhl5J+RSZMjRMdF2rzPWGrkBupYF9vZ6inJxPs7W11qjwLNQ==}
+
+  '@backstage/plugin-app-react@0.2.8':
+    resolution: {integrity: sha512-pW2EmjlVQ7MMy6r9XaBlC1RO+hzusuoGCCjqPBBRXWdNbPwoVuI8F3oTEV5g1k3LD5ty3TeCKWBgoK8HaVtYog==}
+    peerDependencies:
+      '@types/react': ^18
+      react: ^17.0.0 || ^18.0.0
+      react-dom: ^17.0.0 || ^18.0.0
+      react-router-dom: ^6.30.2
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
 
   '@backstage/plugin-app-react@0.3.0':
     resolution: {integrity: sha512-dXpbiavtZqL3ogyeNAwVaBV1FtGtca9BVylhFaA4bTIaq5c+1z5gkrGTBmox0uBnZYGbVo2jk6/N2YTbUSQbgQ==}
@@ -1124,12 +1222,34 @@ packages:
       '@types/react':
         optional: true
 
+  '@backstage/plugin-catalog-node@2.2.6':
+    resolution: {integrity: sha512-/3b4lVt+774nopl9rtJoEUTh5wbf9dqxuGJUEGxDspwemfjCZGH8cc0UUS8V+670ZqVSgj1ypeohTXBbRMDdvw==}
+    peerDependencies:
+      '@backstage/backend-test-utils': ^1.11.8
+    peerDependenciesMeta:
+      '@backstage/backend-test-utils':
+        optional: true
+
   '@backstage/plugin-catalog-node@3.0.0':
     resolution: {integrity: sha512-dCw3cg1ayIOmWtw2i0472cRvG4CD5FNhtPYd8HMRkJuXSjGQTb4/X7Du/iNPVniNPKGnmnh2t2Z5Me/YYiwGTQ==}
     peerDependencies:
       '@backstage/backend-test-utils': ^1.12.0
     peerDependenciesMeta:
       '@backstage/backend-test-utils':
+        optional: true
+
+  '@backstage/plugin-catalog-react@3.3.0':
+    resolution: {integrity: sha512-krESbfmgWtemLzdiO8nvyCBThME0IMRI43zLyXXGKwlPQvikCIUMmBZK9T2/hSRLMHVeW/h0Fa8IgGJKtCcdeA==}
+    peerDependencies:
+      '@backstage/frontend-test-utils': ^0.6.5
+      '@types/react': ^18
+      react: ^17.0.0 || ^18.0.0
+      react-dom: ^17.0.0 || ^18.0.0
+      react-router-dom: ^6.30.2
+    peerDependenciesMeta:
+      '@backstage/frontend-test-utils':
+        optional: true
+      '@types/react':
         optional: true
 
   '@backstage/plugin-catalog-react@4.0.0':
@@ -1156,6 +1276,9 @@ packages:
     peerDependenciesMeta:
       '@types/react':
         optional: true
+
+  '@backstage/plugin-events-node@0.4.27':
+    resolution: {integrity: sha512-ZSaI2uMcAbTBZToI3A/Je+QmcO34kpxlxxhSQ0pZCDcjq9a6UKpWBylweWjLcdjgmA27COauIxJqG0Nf/5uVcg==}
 
   '@backstage/plugin-events-node@0.5.0':
     resolution: {integrity: sha512-EPEcirJVeebGZb5hYn3OlRWCi4YHeXk1FsCFg1XstwqJF274rRJpnLoy2XbrxCGbPSFhsRW6MU2fGaXSYDkWBA==}
@@ -1392,6 +1515,28 @@ packages:
 
   '@backstage/types@1.2.2':
     resolution: {integrity: sha512-gCctHIL3VSCKiffbWDq4Zl2n7g8NPO/dD2ksdOEm9KzWfb5AubsfQzakoKjZ8XvmdaY9jY7j1yRmHSjAqq7rBA==}
+
+  '@backstage/ui@0.17.1':
+    resolution: {integrity: sha512-MnA6dMfETmbOhPnjOtbgnnTVpoE9MVcq+BxpC3WatGi8NtUpZBuDsFHpcEU6xl3oU2FTAwajbcXvgEPKUION2A==}
+    peerDependencies:
+      '@types/react': ^18
+      react: ^18.0.0
+      react-dom: ^18.0.0
+      react-router-dom: ^6.30.2
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+
+  '@backstage/ui@0.19.0':
+    resolution: {integrity: sha512-ORH7P1+SOwilvXDgC+brySVwYqsBhf8ivxQDBgdufV4R7MckTIM05MjUcsswQ07RE6jhvfqSWKU/S8yH9dBQyg==}
+    peerDependencies:
+      '@types/react': ^18
+      react: ^18.0.0
+      react-dom: ^18.0.0
+      react-router-dom: ^6.30.2
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
 
   '@backstage/ui@0.20.0':
     resolution: {integrity: sha512-Ri4U8D6P7W4Cnv5q25WYp2v/KFZI2QPraf/XhISOD232jZhs+9BN6IIdqRvxEGz4GuQcs/CCxzZkoBIDCVVMnA==}
@@ -2083,6 +2228,10 @@ packages:
   '@jsdevtools/ono@7.1.3':
     resolution: {integrity: sha512-4JQNk+3mVzK3xh2rqd6RB4J46qUR19azEHBneZyTZM+c456qOrbbM/5xcR8huNCCcbVt7+UmizG6GuUvPvKUYg==}
 
+  '@jsdoc/salty@0.2.12':
+    resolution: {integrity: sha512-TuB0x50EoAvEX/UEWITd8Mkn3WhiTjSvbTMCLj0BhsQEl5iUzjXdA0bETEVpTk+5TGTLR6QktI9H4hLviVeaAQ==}
+    engines: {node: '>=v12.0.0'}
+
   '@jsep-plugin/assignment@1.4.0':
     resolution: {integrity: sha512-nw2Px23Eirx0PFTVoPrb3FEq9Wkmg6vxcDtt38MtBCf1G0tjLCB9cK+3seOXyiw+6+aalgYhvJabQbWwMVKlEQ==}
     engines: {node: '>= 10.16.0'}
@@ -2285,6 +2434,11 @@ packages:
       '@material-ui/core': ^4.11.2
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
+
+  '@material-table/exporters@1.2.21':
+    resolution: {integrity: sha512-Owd+pc9iQpwac8XKcCfeqdMexqG+J1Zor5tfNdw0obvd6HSXKiGr76ZbMT65FtUGx51jmSnQHflLMXW8ht5w1Q==}
+    peerDependencies:
+      '@material-table/core': '*'
 
   '@material-ui/core@4.12.4':
     resolution: {integrity: sha512-tr7xekNlM9LjA6pagJmL8QCgZXaubWUwkJnoYcMKd4gw/t4XiyvnTkjdGrUVicyB2BsdaAv1tvow45bPM4sSwQ==}
@@ -4386,6 +4540,9 @@ packages:
   '@types/jsonwebtoken@9.0.10':
     resolution: {integrity: sha512-asx5hIG9Qmf/1oStypjanR7iKTv0gXQ1Ov/jfrX6kS/EO0OFni8orbmGCn0672NHR3kXHwpAwR+B368ZGN/2rA==}
 
+  '@types/linkify-it@5.0.0':
+    resolution: {integrity: sha512-sVDA58zAw4eWAffKOaQH5/5j3XeayukzDk+ewSsnv3p4yJEZHCCzMDiZM8e0OUrRvmpGZ85jf4yDHkHsgBNr9Q==}
+
   '@types/long@4.0.2':
     resolution: {integrity: sha512-MqTGEo5bj5t157U6fA/BiDynNkn0YknVdh48CMPkTSpFTVmvao5UQmm7uEF6xBEo7qIMAlY/JSleYaE6VOdpaA==}
 
@@ -4398,8 +4555,14 @@ packages:
   '@types/luxon@3.7.6':
     resolution: {integrity: sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==}
 
+  '@types/markdown-it@14.2.0':
+    resolution: {integrity: sha512-NoQ2yGlLWj4wpxMs+TYmRKk3thDrQ97agr7sFqfLsAlvoS8SNQuTrlObhFqG9iugdTtgOE9jpJ6FNM4ZGsa5xQ==}
+
   '@types/mdast@3.0.15':
     resolution: {integrity: sha512-LnwD+mUEfxWMa1QpDraczIn6k0Ee3SMicuYSSzS6ZYl2gKS09EClnJYGd8Du6rfc5r/GZEk5o1mRb8TaTj03sQ==}
+
+  '@types/mdurl@2.0.0':
+    resolution: {integrity: sha512-RGdgjQUZba5p6QEFAVx2OGb8rQDL/cPRG7GiedRzMcJ1tYnUANBncjbSB1NRGwbvjcPeikRABz2nshyPk1bhWg==}
 
   '@types/mime@1.3.5':
     resolution: {integrity: sha512-/pyBZWSLD2n0dcHE3hq8s8ZvcETHtEuF+3E7XVt0Ig2nvsVQXdghHVcEkIWjy9A0wKfTn97a/PSDYohKIlnP/w==}
@@ -4428,6 +4591,9 @@ packages:
   '@types/node@26.6.5':
     resolution: {integrity: sha512-uMzsv9stDdofIZBx4UGh4Z9ZgXnGC9seRDscilBcTHAeOFk67MZg/k9bWVfO+bk4qZmG+l52hRnLwUiH2LnJTg==}
 
+  '@types/pako@2.0.4':
+    resolution: {integrity: sha512-VWDCbrLeVXJM9fihYodcLiIv0ku+AlOa/TQ1SvYOaBuyrSKgEcro95LJyIsJ4vSo6BXIxOKxiJAat04CmST9Fw==}
+
   '@types/parse-json@4.0.2':
     resolution: {integrity: sha512-dISoDXWWQwUquiKsyZ4Ng+HX2KsPL7LyHKHQwgGFEA3IaKac4Obd+h2a/a6waisAoepJlBcx9paWqjA8/HVjCw==}
 
@@ -4448,6 +4614,9 @@ packages:
 
   '@types/qs@6.15.1':
     resolution: {integrity: sha512-GZHUBZR9hckSUhrxmp1nG6NwdpM9fCunJwyThLW1X3AyHgd9IlHb6VANpQQqDr2o/qQp6McZ3y/IA2rVzKzSbw==}
+
+  '@types/raf@3.4.3':
+    resolution: {integrity: sha512-c4YAvMedbPZ5tEyxzQdMoOhhJ4RD3rngZIdwC2/qDN3d7JpEhB6fiBRKVY1lg5B7Wk+uPBjn5f39j1/2MY1oOw==}
 
   '@types/ramda@0.30.2':
     resolution: {integrity: sha512-PyzHvjCalm2BRYjAU6nIB3TprYwMNOUY/7P/N8bSzp9W/yM2YrtGtAnnVtaCNSeOZ8DzKyFDvaqQs7LnWwwmBA==}
@@ -5466,6 +5635,14 @@ packages:
   caniuse-lite@1.0.30001816:
     resolution: {integrity: sha512-+8Yx7BXCoqk6IF8yTicjfUR6D/ldJzdlsodlEOiOSPmhK844WIgk67/zIQaGAOxNkZyyvBlrRFnLvqKIoqbAFw==}
 
+  canvg@3.0.11:
+    resolution: {integrity: sha512-5ON+q7jCTgMp9cjpu4Jo6XbvfYwSB2Ow3kzHKfIyJfaCAOHLbdKPQqGKgfED/R5B+3TFFfe8pegYA+b423SRyA==}
+    engines: {node: '>=10.0.0'}
+
+  catharsis@0.9.0:
+    resolution: {integrity: sha512-prMTQVpcns/tzFgFVkVp6ak6RykZyWb3gu8ckUpd6YkTlacOd3DXGJjIpD4Q6zJirizvaiAjSSHlOsA+6sNh2A==}
+    engines: {node: '>= 10'}
+
   ccount@2.0.1:
     resolution: {integrity: sha512-eyrF0jiFpY+3drT6383f1qhkbGsLSifNAjA61IUjZjmLCWjItY6LB9ft9YhoDgwfmclB2zhu51Lc7+95b8NRAg==}
 
@@ -5590,6 +5767,10 @@ packages:
 
   clone@1.0.4:
     resolution: {integrity: sha512-JQHZ2QMW6l3aH/j6xCqQThY/9OH4D/9ls34cgkUBiEeocRTU04tHfKPBsUK1PqZCUQM7GiA0IIXJSuXHI64Kbg==}
+    engines: {node: '>=0.8'}
+
+  clone@2.1.2:
+    resolution: {integrity: sha512-3Pe/CF1Nn94hyhIYpjtiLhdCoEoz0DqQ+988E9gmeEdQZlojxnOb74wctFyuwWQHzqyf9X7C7MG8juUpqBJT8w==}
     engines: {node: '>=0.8'}
 
   clsx@1.2.1:
@@ -5895,6 +6076,9 @@ packages:
 
   css-in-js-utils@3.1.0:
     resolution: {integrity: sha512-fJAcud6B3rRu+KHYk+Bwf+WFL2MDCJJ1XG9x137tJQ0xYxor7XziQtuGFbWNdqrvF4Tk26O3H73nfVqXt/fW1A==}
+
+  css-line-break@2.1.0:
+    resolution: {integrity: sha512-FHcKFCZcAha3LwfVBhCQbW2nCNbkZXn7KVUJcsT5/P8YmfsVja0FMPJr0B903j/E69HUphKiV9iQArX8SDYA4w==}
 
   css-loader@6.11.0:
     resolution: {integrity: sha512-CTJ+AEQJjq5NzLga5pE39qdiSV56F8ywCIsqNIRF0r7BDgWsN25aazToqAFg7ZrtA/U016xudB3ffgweORxX7g==}
@@ -6746,6 +6930,9 @@ packages:
     resolution: {integrity: sha512-i/2XbnSz/uxRCU6+NdVJgKWDTM427+MqYbkQzD321DuCQJUqOuJKIA0IM2+W2xtYHdKOmZ4dR6fExsd4SXL+WQ==}
     engines: {node: '>=6'}
 
+  eventemitter2@6.4.9:
+    resolution: {integrity: sha512-JEPTiaOt9f04oa6NOkc4aH+nVp5I3wEjpHbIPqfgCdD5v5bUzy7xQqwcVO2aDQgOWhI28da57HksMrzK9HlRxg==}
+
   eventemitter3@3.1.2:
     resolution: {integrity: sha512-tvtQIeLVHjDkJYnzf2dgVMxfuSGJeM/7UCG17TT4EumTfNtF+0nebF/4zWOIkCreAbtNqhGEboB6BWrwqNaw4Q==}
 
@@ -6851,6 +7038,9 @@ packages:
   fast-memoize@2.5.2:
     resolution: {integrity: sha512-Ue0LwpDYErFbmNnZSF0UH6eImUwDmogUO1jyE+JbN2gsQz/jICm1Ve7t9QT0rNSsfJt+Hs4/S3GnsDVjL4HVrw==}
 
+  fast-png@6.4.0:
+    resolution: {integrity: sha512-kAqZq1TlgBjZcLr5mcN6NP5Rv4V2f22z00c3g8vRrwkcqjerx7BEhPbOnWCPqaHUl2XWQBJQvOT/FQhdMT7X/Q==}
+
   fast-shallow-equal@1.0.0:
     resolution: {integrity: sha512-HPtaa38cPgWvaCFmRNhlc6NG7pv6NUHqjPgVAkWGoB9mQMwYB27/K0CvOM5Czy+qpT3e8XJ6Q4aPAnzpNpzNaw==}
 
@@ -6895,6 +7085,9 @@ packages:
   fecha@4.2.3:
     resolution: {integrity: sha512-OP2IUU6HeYKJi3i0z4A19kHMQoLVs4Hc+DPqqxI2h/DPZHTm/vjsfC6P0b4jCMy14XizLBqvndQ+UilD7707Jw==}
 
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
+
   figures@3.2.0:
     resolution: {integrity: sha512-yaduQFRKLXYOGgEn6AZau90j3ggSOyiqXU0F9JZfeXYhNa+Jk4X+s45A2zg5jns87GAFa34BBm2kXw4XpNcbdg==}
     engines: {node: '>=8'}
@@ -6905,6 +7098,9 @@ packages:
 
   file-uri-to-path@1.0.0:
     resolution: {integrity: sha512-0Zt+s3L7Vf1biwWZ29aARiVYLx7iMGnEUl9x33fbB/j3jR81u/O2LbqK+Bm1CDSNDKVtJ/YjwY7TUd5SkeLQLw==}
+
+  filefy@0.1.11:
+    resolution: {integrity: sha512-gPcFFtRTcgllmGUKMyW1tSp4RlK2CTf9NyJZSCEuAfuH9siE45UWVwb75Uoi9OP81+FZq/4Se61dVlU3nk/TOA==}
 
   filesize@8.0.7:
     resolution: {integrity: sha512-pjmC+bkIF8XI7fWaH8KxHcZL3DPybs1roSKP4rKDvy20tAWwIObE4+JIseG2byfGKhud5ZnM4YSGKBz7Sh0ndQ==}
@@ -7352,6 +7548,9 @@ packages:
     resolution: {integrity: sha512-Bb33KbowVTIj5s7Ked1OsqHUeCpz//tPwR+E2zJgJKo9Z5XolZ9b6bdUgjmYlwnWhoOQKoTd1TYToZGn5mAYOg==}
     engines: {node: '>= 0.8'}
 
+  hash-it@6.0.1:
+    resolution: {integrity: sha512-qhl8+l4Zwi1eLlL3lja5ywmDQnBzLEJxd0QJoAVIgZpgQbdtVZrN5ypB0y3VHwBlvAalpcbM2/A6x7oUks5zNg==}
+
   hash.js@1.1.7:
     resolution: {integrity: sha512-taOaskGt4z4SOANNseOviYDvjEJinIkRgmp7LbKP2YTTmVxWBl87s/uzK9r+44BclBSp2X7K1hqeNfz9JbBeXA==}
 
@@ -7465,6 +7664,10 @@ packages:
         optional: true
       webpack:
         optional: true
+
+  html2canvas@1.4.1:
+    resolution: {integrity: sha512-fPU6BHNpsyIhr8yyMpTLLxAbkaK8ArIBcmZIRiBLiDhjeqvXolaEmDGmELFuX9I4xDcaKKcJl+TKZLqruBbmWA==}
+    engines: {node: '>=8.0.0'}
 
   htmlparser2@6.1.0:
     resolution: {integrity: sha512-gyyPk6rgonLFEDGoeRgQNaEUvdJ4ktTmmUh/h2t7s+M8oPpIPxgNACWa+6ESR57kXstwqPiCut0V8NRpcwgU7A==}
@@ -7618,6 +7821,9 @@ packages:
     resolution: {integrity: sha512-EdDDZu4A2OyIK7Lr/2zG+w5jmbuk1DVBnEwREQvBzspBJkCEbRa8GxU1lghYcaGJCnRWibjDXlq779X1/y5xwg==}
     engines: {node: '>=8'}
 
+  infinispan@0.13.0:
+    resolution: {integrity: sha512-BgbHUYr1/YAkRYi6Zv1WIewOJrcjEcmMUKnCRawpAbJtIGDufmpx5lxDQ6s9DulSQgGOq3UdL+tNON5jdGwk2w==}
+
   infinispan@0.16.3:
     resolution: {integrity: sha512-q7ULjYYSbj1ZDNL0fDkvjjE6ylSxtVhFirEOsozu7/jgs0cl+BPv7tB9by6oK7Oeb6Obw6k6tpQQA8GiGNCi3g==}
 
@@ -7658,6 +7864,9 @@ packages:
 
   invariant@2.2.4:
     resolution: {integrity: sha512-phJfQVBuaJM5raOpJjSfkiD6BpbCE4Ns//LaXl6wGYtUBY83nWS6Rf9tXm2e8VaK60JEjYldbPif/A2B1C2gNA==}
+
+  iobuffer@5.4.0:
+    resolution: {integrity: sha512-DRebOWuqDvxunfkNJAlc3IzWIPD5xVxwUNbHr7xKB8E6aLJxIPfNX3CoMJghcFjpv6RWQsrcJbghtEwSPoJqMA==}
 
   iovalkey@0.3.3:
     resolution: {integrity: sha512-4rTJX6Q5wTYEvxboXi8DsEiUo+OvqJGtLYOSGm37KpdRXsG5XJjbVtYKGJpPSWP+QT7rWscA4vsrdmzbEbenpw==}
@@ -8136,6 +8345,9 @@ packages:
     resolution: {integrity: sha512-rg9zJN+G4n2nfJl5MW3BMygZX56zKPNVEYYqq7adpmMh4Jn2QNEwhvQlFy6jPVdcod7txZtKHWnyZiA3a0zP7A==}
     hasBin: true
 
+  jose@5.10.0:
+    resolution: {integrity: sha512-s+3Al/p9g32Iq+oqXxkW//7jk2Vig6FF1CFqzVXoTUXt2qz89YWbL+OwS17NFYEvxC35n0FKeGO2LGYSxeM2Gg==}
+
   jose@6.3.1:
     resolution: {integrity: sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==}
 
@@ -8161,6 +8373,14 @@ packages:
 
   js-yaml@5.5.0:
     resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+    hasBin: true
+
+  js2xmlparser@4.0.2:
+    resolution: {integrity: sha512-6n4D8gLlLf1n5mNLQPRfViYzu9RATblzPEtm1SthMX1Pjao0r9YI9nw7ZIfRxQMERS87mcswrg+r/OYrPRX6jA==}
+
+  jsdoc@4.0.5:
+    resolution: {integrity: sha512-P4C6MWP9yIlMiK8nwoZvxN84vb6MsnXcHuy7XzVOvQoCizWX5JFCBsWIIWKXBltpoRZXddUOVQmCTOZt9yDj9g==}
+    engines: {node: '>=12.0.0'}
     hasBin: true
 
   jsdom@27.4.0:
@@ -8201,6 +8421,10 @@ packages:
 
   json-pointer@0.6.2:
     resolution: {integrity: sha512-vLWcKbOaXlO+jvRy4qNd+TI1QUPZzfJj1tpJ3vAXDych5XJf93ftpUKe5pKCrzyIIwgBJcOcCVRUfqQP25afBw==}
+
+  json-rules-engine@7.3.1:
+    resolution: {integrity: sha512-NyRTQZllvAt7AQ3g9P7/t4nIwlEB+EyZV7y8/WgXfZWSlpcDryt1UH9CsoU+Z+MDvj8umN9qqEcbE6qnk9JAHw==}
+    engines: {node: '>=18.0.0'}
 
   json-schema-compare@0.2.2:
     resolution: {integrity: sha512-c4WYmDKyJXhs7WWvAWm3uIYnfyWFoIp+JEoX34rctVvEkMYCPGhXtvmFFXiffBbxfZsvQ0RNnV5H7GvDF5HCqQ==}
@@ -8265,6 +8489,14 @@ packages:
     resolution: {integrity: sha512-MT/xP0CrubFRNLNKvxJ2BYfy53Zkm++5bX9dtuPbqAeQpTVe0MQTFhao8+Cp//EmJp244xt6Drw/GVEGCUj40g==}
     engines: {node: '>=12', npm: '>=6'}
 
+  jspdf-autotable@5.0.9:
+    resolution: {integrity: sha512-wIOG2ggjG6Y7qvqjgFACZZeu+oHxoxrhwCn1lTMxjPhojLVVvu2U2yS2srVCYl0CXe6pqiG/jQMIIS0CFn1ssw==}
+    peerDependencies:
+      jspdf: ^2 || ^3 || ^4
+
+  jspdf@4.2.1:
+    resolution: {integrity: sha512-YyAXyvnmjTbR4bHQRLzex3CuINCDlQnBqoSYyjJwTP2x9jDLuKDzy7aKUl0hgx3uhcl7xzg32agn5vlie6HIlQ==}
+
   jss-plugin-camel-case@10.10.0:
     resolution: {integrity: sha512-z+HETfj5IYgFxh1wJnUAU8jByI48ED+v0fuTuhKrPR+pRBYS2EDwbusU8aFOpCdYhtRc9zhN+PJ7iNE8pAWyPw==}
 
@@ -8318,6 +8550,9 @@ packages:
   kind-of@6.0.3:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
     engines: {node: '>=0.10.0'}
+
+  klaw@3.0.0:
+    resolution: {integrity: sha512-0Fo5oir+O9jnXu5EefYbVK+mHMBeEVEy2cmctR1O1NECcCkPRreJKrS6Qt/j3KC2C148Dfo9i3pCmCMsdqGr0g==}
 
   kleur@3.0.3:
     resolution: {integrity: sha512-eTIzlVOSUR+JxdDFepEYcBMtZ9Qqdef+rnzWdRZuMbOywu5tO2w2N7rqjoANZ5k9vywhL6Br1VRjUIgTQx4E8w==}
@@ -8571,6 +8806,12 @@ packages:
   make-dir@4.0.0:
     resolution: {integrity: sha512-hXdUTZYIVOt1Ex//jAQi+wTZZpUpwBj/0QsOzqegb3rGMMeJiSEu5xLHnYfBrRV4RH2+OCSOO95Is/7x1WJ4bw==}
     engines: {node: '>=10'}
+
+  markdown-it-anchor@8.6.7:
+    resolution: {integrity: sha512-FlCHFwNnutLgVTflOYHPW2pPcl2AACqVzExlkGQNsi4CJgqOHN7YTgDd4LuhgN1BFO3TS0vLAruV1Td6dwWPJA==}
+    peerDependencies:
+      '@types/markdown-it': '*'
+      markdown-it: '*'
 
   markdown-it@14.3.3:
     resolution: {integrity: sha512-L//tDAkjTjJCU6pBUSBTgs3Kg4InVaZuUZog/b6V12UKhcDQ7S78877ibbCanRExwPuYP1CZD7Gd2dxSy1GXRg==}
@@ -8962,6 +9203,11 @@ packages:
 
   mkdirp-classic@0.5.3:
     resolution: {integrity: sha512-gKLcREMhtuZRwRAfqP3RFW+TK4JqApVBtOIftVgjuABpAtpxhPGaDcfvbhNvD0B8iD1oUr/txX35NjcaY6Ns/A==}
+
+  mkdirp@1.0.4:
+    resolution: {integrity: sha512-vVqVZQyf3WLx2Shd0qJ9xuvqgAyKPLAiqITEtqW0oIUjzo3PePDd6fW9iFz30ef7Ysp/oiWqbhszeGWW2T6Gzw==}
+    engines: {node: '>=10'}
+    hasBin: true
 
   mockttp@4.6.5:
     resolution: {integrity: sha512-onSD5lB9vTiv9rJ6UgWp89YE7KAReO6B2krgj9GaXGRCqYb9sNGFHg4EVUYQKMkQbwspZIbSItGeVlYwAJ9WfQ==}
@@ -9396,6 +9642,9 @@ packages:
   pako@1.0.11:
     resolution: {integrity: sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==}
 
+  pako@2.2.0:
+    resolution: {integrity: sha512-zJq6RP/5q+TO2OpFV3FHzlPnFjmkb7Nc99a5SNjJE+uu/PkpChs+NIZSSzbBoD+6kjiISXjfYdwj1ZRQ81dz/w==}
+
   param-case@3.0.4:
     resolution: {integrity: sha512-RXlj7zCYokReqWpOPH9oYivUzLYZ5vAPIfEmCTNViosC78F8F0H9y7T7gG2M39ymgutxF5gcFEsyZQSph9Bp3A==}
 
@@ -9526,6 +9775,9 @@ packages:
 
   pend@1.2.0:
     resolution: {integrity: sha512-F3asv42UuXchdzt+xXqfW1OGlVBe+mxa2mqI0pg5yAHZPvFmY3Y6drSf/GQ1A86WgWEN9Kzh/WrgKa6iGcHXLg==}
+
+  performance-now@2.1.0:
+    resolution: {integrity: sha512-7EAHlyLHI56VEIdK57uwHdHKIaAGbnXPiw0yWbarQZOKaKpvUIgW0jWRVLiatnM+XXlSwsanIBH/hzGMJulMow==}
 
   pg-cloudflare@1.4.1:
     resolution: {integrity: sha512-6PQbsFWZcp9EmJEwy5cGQ2La+AMWpP46lgbb8X+U/XsHIUweYDNCpeuKck5RxL2MdVFi7krbbEi5nX4Zh7JhrQ==}
@@ -10036,6 +10288,9 @@ packages:
   raf-schd@4.0.3:
     resolution: {integrity: sha512-tQkJl2GRWh83ui2DiPTJz9wEiMN20syf+5oKfB03yYP7ioZcJwsIK8FjrtLwH1m7C7e+Tt2yYBlrOpdT+dyeIQ==}
 
+  raf@3.4.1:
+    resolution: {integrity: sha512-Sq4CW4QhwOHE8ucn6J34MqtZCeWFP2aQSmrlroYgqAV1PjStIhJXxYuTgUIfkEk7zTLjmIjLmU5q+fbD1NnOJA==}
+
   railroad-diagrams@1.0.0:
     resolution: {integrity: sha512-cz93DjNeLY0idrCNOH6PviZGRN9GJhsdm9hpn1YCS879fj4W+x5IFJhhkRZcwVgMmFF7R82UA/7Oh+R8lLZg6A==}
 
@@ -10495,6 +10750,9 @@ packages:
   refractor@5.0.0:
     resolution: {integrity: sha512-QXOrHQF5jOpjjLfiNk5GFnWhRXvxjUVnlFxkeDmewR5sXkr3iM46Zo+CnRR8B+MDVqkULW4EcLVcRBNOPXHosw==}
 
+  regenerator-runtime@0.13.11:
+    resolution: {integrity: sha512-kY1AZVr2Ra+t+piVaJ4gxaFaReZVH40AKNo7UCX6W+dEwBo/2oZJzqfuN1qLq1oL45o56cPaTXELwrTh8Fpggg==}
+
   regexp.prototype.flags@1.5.4:
     resolution: {integrity: sha512-dYqgNSZbDwkaJ2ceRd9ojCGjBq+mOm9LmtXnAnEGyHhN/5R7iDW2TRw3h+o/jCFxus3P2LfWIIiwowAjANm7IA==}
     engines: {node: '>= 0.4'}
@@ -10545,6 +10803,9 @@ packages:
 
   requires-port@1.0.0:
     resolution: {integrity: sha512-KigOCHcocU3XODJxsu8i/j8T9tzT4adHiecwORRQ0ZZFcp7ahwXuRU1m+yuO90C5ZUyGeGfocHDI14M3L3yDAQ==}
+
+  requizzle@0.2.4:
+    resolution: {integrity: sha512-JRrFk1D4OQ4SqovXOgdav+K8EAhSB/LJZqCz8tbX0KObcdeM15Ss59ozWMBWmmINMagCwmqn4ZNryUGpBsl6Jw==}
 
   reselect@5.3.0:
     resolution: {integrity: sha512-XGoLeRAVzUTcJ1qkxPQhDJyIZ5d6zzZD9nT7AEZOaaU9UbWclhycElmhO+VD5bFeLuzhPBaOV2oXC8uG35ZSpg==}
@@ -10613,6 +10874,10 @@ packages:
 
   rfdc@1.4.1:
     resolution: {integrity: sha512-q1b3N5QkRUWUl7iyylaaj3kOpIT0N2i9MqIEQXP73GVsN9cw3fdx8X63cEmWhJGi2PPCF23Ijp7ktmd39rawIA==}
+
+  rgbcolor@1.0.1:
+    resolution: {integrity: sha512-9aZLIrhRaD97sgVhtJOW6ckOEh6/GnvQtdVNfdZ6s67+3/XwLS9lBcQYzEEhYVeUowN7pRzMLsyGhK2i/xvWbw==}
+    engines: {node: '>= 0.8.15'}
 
   rifm@0.7.0:
     resolution: {integrity: sha512-DSOJTWHD67860I5ojetXdEQRIBvF6YcpNe53j0vn1vp9EUb9N80EiZTxgP+FkDKorWC8PZw052kTF4C1GOivCQ==}
@@ -10989,6 +11254,10 @@ packages:
     resolution: {integrity: sha512-XlkWvfIm6RmsWtNJx+uqtKLS8eqFbxUg0ZzLXqY0caEy9l7hruX8IpiDnjsLavoBgqCCR71TqWO8MaXYheJ3RQ==}
     engines: {node: '>=10'}
 
+  stackblur-canvas@2.7.0:
+    resolution: {integrity: sha512-yf7OENo23AGJhBriGx0QivY5JP6Y1HbrrDI6WLt6C5auYZXlQrheoY8hD4ibekFKz1HOfE48Ww8kMWMnJD/zcQ==}
+    engines: {node: '>=0.1.14'}
+
   stackframe@1.3.4:
     resolution: {integrity: sha512-oeVtt7eWQS+Na6F//S4kJ2K2VbRlS9D43mAlMyVpVWovy9o+jfgH8O9agzANzaiLjclA0oYzUXEM4PurhSUChw==}
 
@@ -11184,6 +11453,10 @@ packages:
     resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
     engines: {node: '>= 0.4'}
 
+  svg-pathdata@6.0.3:
+    resolution: {integrity: sha512-qsjeeq5YjBZ5eMdFuUa4ZosMLxgr5RZ+F+Y1OrDhuOCEInRMA3x74XdBtggJcj9kOeInz0WE+LgCPDkZFlBYJw==}
+    engines: {node: '>=12.0.0'}
+
   svgo@2.8.4:
     resolution: {integrity: sha512-2GJ4h3rl13qYTdwllaK6QlL8tG+UrM8626V2Ylcd/yBUv2Y/EwLsYisVV6UDCRmlk+C74G8nMpxJCk0RWPdDCw==}
     engines: {node: '>=10.13.0'}
@@ -11281,6 +11554,9 @@ packages:
 
   text-hex@1.0.0:
     resolution: {integrity: sha512-uuVGNWzgJ4yhRaNSiubPY7OjISw4sw4E5Uv0wbjp+OzcbmVU/rsT8ujgcXJhn9ypzsgr5vlzpPqP+MBBKcGvbg==}
+
+  text-segmentation@1.0.3:
+    resolution: {integrity: sha512-iOiPUo/BGnZ6+54OsWxZidGCsdU8YbE4PSpdPinp7DeMtUJNJBoJ/ouUSTJjHkh1KntHaltHl/gDs2FC4i5+Nw==}
 
   text-table@0.2.0:
     resolution: {integrity: sha512-N+8UisAXDGk8PFXP4HAzVR9nbfmVJ3zYLAWiTIoqC5v5isinhr+r5uaO8+7r3BMfuNIufIsA7RdpVgacC2cSpw==}
@@ -11707,6 +11983,9 @@ packages:
     resolution: {integrity: sha512-pMZTvIkT1d+TFGvDOqodOclx0QWkkgi6Tdoa8gC8ffGAAqz9pzPTZWAybbsHHoED/ztMtkv/VoYTYyShUn81hA==}
     engines: {node: '>= 0.4.0'}
 
+  utrie@1.0.2:
+    resolution: {integrity: sha512-1MLa5ouZiOmQzUbjbu9VmjLzn1QLXBhwpUa7kdLUQK+KQ5KA9I1vk5U4YHe/X2Ch7PYnJfWuWT+VbuxbGwljhw==}
+
   uuid@11.1.1:
     resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
     hasBin: true
@@ -11947,6 +12226,9 @@ packages:
 
   xmlchars@2.2.0:
     resolution: {integrity: sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==}
+
+  xmlcreate@2.0.4:
+    resolution: {integrity: sha512-nquOebG4sngPmGPICTS5EnxqhKbCmz5Ox5hsszI2T6U5qdrJizBc+0ilYSEjTSzU0yZcmvppztXe/5Al5fUwdg==}
 
   xtend@4.0.2:
     resolution: {integrity: sha512-LKYU1iAXJXUgAXn9URjiu+MWhyUXHsvfp7mcuYm9dSUKK0/CjtrUwFAxD82/mCWbtLsGjFIad0wIsod4zrTAEQ==}
@@ -12790,6 +13072,218 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
+  '@backstage-community/plugin-tech-insights-backend-module-jsonfc@0.10.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage-community/plugin-tech-insights-common': 0.11.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage-community/plugin-tech-insights-node': 2.9.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/config': 1.3.11
+      '@backstage/errors': 1.4.0
+      '@backstage/plugin-catalog-node': 2.2.6(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/types': 1.2.2
+      ajv: 8.20.0
+      json-rules-engine: 7.3.1
+      lodash: 4.18.1
+      luxon: 3.7.2
+    transitivePeerDependencies:
+      - '@backstage/backend-test-utils'
+      - '@types/react'
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react
+      - react-dom
+      - react-router-dom
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage-community/plugin-tech-insights-backend@3.1.0(@swc/core@1.16.18(@swc/helpers@0.5.23))(@types/node@24.19.2)(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage-community/plugin-tech-insights-common': 0.11.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage-community/plugin-tech-insights-node': 2.9.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/backend-defaults': 0.17.9(@swc/core@1.16.18(@swc/helpers@0.5.23))(@types/node@24.19.2)(better-sqlite3@12.11.1)(supports-color@8.1.1)
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-client': 1.16.4
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/config': 1.3.11
+      '@backstage/errors': 1.4.0
+      '@backstage/plugin-permission-common': 0.9.13
+      '@backstage/types': 1.2.2
+      '@types/express': 4.17.25
+      '@types/luxon': 3.7.6
+      express: 4.22.3(supports-color@8.1.1)
+      express-promise-router: 4.1.1(@types/express@4.17.25)(express@4.22.3(supports-color@8.1.1))
+      knex: 3.3.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      lodash: 4.18.1
+      luxon: 3.7.2
+      p-limit: 3.1.0
+      semver: 7.8.5
+      yn: 4.0.0
+    transitivePeerDependencies:
+      - '@google-cloud/cloud-sql-connector'
+      - '@swc/core'
+      - '@types/node'
+      - '@types/react'
+      - bare-abort-controller
+      - bare-buffer
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react
+      - react-dom
+      - react-native-b4a
+      - react-router-dom
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage-community/plugin-tech-insights-common@0.11.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/errors': 1.4.0
+      '@backstage/plugin-permission-common': 0.9.13
+      '@backstage/types': 1.2.2
+      '@types/luxon': 3.7.6
+      fast-json-stable-stringify: 2.1.0
+      luxon: 3.7.2
+      qs: 6.16.1
+    transitivePeerDependencies:
+      - '@types/react'
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react
+      - react-dom
+      - react-router-dom
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage-community/plugin-tech-insights-node@2.9.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage-community/plugin-tech-insights-common': 0.11.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/config': 1.3.11
+      '@backstage/types': 1.2.2
+      '@types/luxon': 3.7.6
+      luxon: 3.7.2
+    transitivePeerDependencies:
+      - '@types/react'
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react
+      - react-dom
+      - react-router-dom
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage-community/plugin-tech-insights-react@1.7.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(mysql2@3.24.6(@types/node@24.19.2))(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage-community/plugin-tech-insights-common': 0.11.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/filter-predicates': 0.1.5
+      '@backstage/frontend-plugin-api': 0.18.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/plugin-catalog-react': 3.3.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/types': 1.2.2
+      '@material-ui/core': 4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@material-ui/icons': 4.11.3(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@material-ui/lab': 4.0.0-alpha.61(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react: 18.3.1
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - '@backstage/frontend-test-utils'
+      - '@emotion/react'
+      - '@emotion/styled'
+      - '@types/react'
+      - '@types/react-dom'
+      - better-sqlite3
+      - encoding
+      - js-cookie
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react-dom
+      - react-native
+      - react-router-dom
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage-community/plugin-tech-insights@1.5.0(68af2714ba83350f2eb30a4dbe0463a2)':
+    dependencies:
+      '@backstage-community/plugin-tech-insights-common': 0.11.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage-community/plugin-tech-insights-react': 1.7.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(mysql2@3.24.6(@types/node@24.19.2))(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/core-compat-api': 0.5.16(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/core-components': 0.18.16(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/errors': 1.4.0
+      '@backstage/filter-predicates': 0.1.5
+      '@backstage/frontend-plugin-api': 0.18.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/plugin-catalog-react': 3.3.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/types': 1.2.2
+      '@backstage/ui': 0.17.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@material-table/exporters': 1.2.21(@material-table/core@3.2.5(patch_hash=e9a198f14a78fdfb39976a3a24a0f77e4c0aa79ae8b464f355e05c9f20e2438e)(@date-io/core@1.3.13)(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
+      '@material-ui/core': 4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@material-ui/icons': 4.11.3(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@material-ui/lab': 4.0.0-alpha.61(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@types/react': 18.3.32
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      react-router-dom: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-use: 17.6.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - '@backstage/frontend-test-utils'
+      - '@emotion/react'
+      - '@emotion/styled'
+      - '@material-table/core'
+      - '@types/react-dom'
+      - better-sqlite3
+      - encoding
+      - js-cookie
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react-native
+      - sqlite3
+      - supports-color
+      - tedious
+
   '@backstage/backend-app-api@1.9.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)':
     dependencies:
       '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
@@ -12807,6 +13301,98 @@ snapshots:
       - pg
       - pg-native
       - pg-query-stream
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage/backend-defaults@0.17.9(@swc/core@1.16.18(@swc/helpers@0.5.23))(@types/node@24.19.2)(better-sqlite3@12.11.1)(supports-color@8.1.1)':
+    dependencies:
+      '@aws-sdk/abort-controller': 3.370.0
+      '@aws-sdk/client-codecommit': 3.1152.0
+      '@aws-sdk/client-s3': 3.1152.0
+      '@aws-sdk/credential-providers': 3.1152.0
+      '@aws-sdk/rds-signer': 3.1152.0
+      '@aws-sdk/types': 3.974.6
+      '@azure/identity': 4.14.0(supports-color@8.1.1)
+      '@azure/storage-blob': 12.34.0(supports-color@8.1.1)
+      '@backstage/backend-app-api': 1.9.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/backend-dev-utils': 0.1.7
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/cli-node': 0.3.6(@swc/core@1.16.18(@swc/helpers@0.5.23))
+      '@backstage/config': 1.3.11
+      '@backstage/config-loader': 1.11.5
+      '@backstage/errors': 1.4.0
+      '@backstage/integration': 2.3.0(supports-color@8.1.1)
+      '@backstage/integration-aws-node': 0.2.4
+      '@backstage/plugin-auth-node': 0.7.8(supports-color@8.1.1)
+      '@backstage/plugin-events-node': 0.4.27(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/plugin-permission-common': 0.9.13
+      '@backstage/plugin-permission-node': 0.11.6(supports-color@8.1.1)
+      '@backstage/types': 1.2.2
+      '@google-cloud/storage': 7.22.0(supports-color@8.1.1)
+      '@keyv/memcache': 2.0.2(keyv@5.6.0)
+      '@keyv/redis': 4.6.0(keyv@5.6.0)
+      '@keyv/valkey': 1.0.11(supports-color@8.1.1)
+      '@manypkg/get-packages': 1.1.3
+      '@octokit/rest': 19.0.13
+      '@opentelemetry/api': 1.9.1
+      '@types/cors': 2.8.19
+      '@types/express': 4.17.25
+      archiver: 7.0.1
+      base64-stream: 1.0.0
+      compression: 1.8.2(supports-color@8.1.1)
+      concat-stream: 2.0.0
+      cookie: 0.7.2
+      cors: 2.8.6
+      cron: 3.5.0
+      express: 4.22.3(supports-color@8.1.1)
+      express-promise-router: 4.1.1(@types/express@4.17.25)(express@4.22.3(supports-color@8.1.1))
+      express-rate-limit: 8.7.1(express@4.22.3(supports-color@8.1.1))(supports-color@8.1.1)
+      fs-extra: 11.4.1
+      git-url-parse: 15.0.0
+      helmet: 6.2.0
+      infinispan: 0.13.0(supports-color@8.1.1)
+      iovalkey: 0.3.3(supports-color@8.1.1)
+      is-glob: 4.0.3
+      jose: 5.10.0
+      keyv: 5.6.0
+      knex: 3.3.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      lodash: 4.18.1
+      logform: 2.7.0
+      luxon: 3.7.2
+      minimatch: 11.0.12
+      mysql2: 3.24.6(@types/node@24.19.2)
+      node-fetch: 2.7.0
+      node-forge: 1.4.4
+      p-limit: 3.1.0
+      path-to-regexp: 8.4.2
+      pg: 8.23.1
+      pg-connection-string: 2.14.1
+      pg-format: 1.0.4
+      rate-limit-redis: 4.3.1(express-rate-limit@8.7.1(express@4.22.3(supports-color@8.1.1))(supports-color@8.1.1))
+      raw-body: 2.5.3
+      selfsigned: 2.4.1
+      tar: 8.1.5
+      triple-beam: 1.4.1
+      winston: 3.19.0
+      winston-transport: 4.9.0
+      yauzl: 3.4.0
+      yn: 4.0.0
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
+    optionalDependencies:
+      better-sqlite3: 12.11.1
+    transitivePeerDependencies:
+      - '@swc/core'
+      - '@types/node'
+      - bare-abort-controller
+      - bare-buffer
+      - encoding
+      - mariadb
+      - mysql
+      - pg-native
+      - pg-query-stream
+      - react-native-b4a
       - sqlite3
       - supports-color
       - tedious
@@ -13832,6 +14418,33 @@ snapshots:
     optionalDependencies:
       '@types/react': 18.3.32
 
+  '@backstage/core-compat-api@0.5.16(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/errors': 1.4.0
+      '@backstage/filter-predicates': 0.2.1
+      '@backstage/frontend-plugin-api': 0.18.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/plugin-app-react': 0.2.8(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/plugin-catalog-react': 3.3.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/types': 1.2.2
+      '@backstage/version-bridge': 1.1.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      lodash: 4.18.1
+      prop-types: 15.8.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      react-router-dom: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+    optionalDependencies:
+      '@types/react': 18.3.32
+    transitivePeerDependencies:
+      - '@backstage/frontend-test-utils'
+      - '@emotion/react'
+      - '@emotion/styled'
+      - '@types/react-dom'
+      - encoding
+      - js-cookie
+      - react-native
+      - supports-color
+
   '@backstage/core-compat-api@0.6.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
     dependencies:
       '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
@@ -13950,6 +14563,14 @@ snapshots:
       '@manypkg/get-packages': 1.1.3
       minimatch: 11.0.12
 
+  '@backstage/filter-predicates@0.1.5':
+    dependencies:
+      '@backstage/config': 1.3.11
+      '@backstage/errors': 1.4.0
+      '@backstage/types': 1.2.2
+      zod: 4.6.7
+      zod-validation-error: 5.0.0(zod@4.6.7)
+
   '@backstage/filter-predicates@0.2.1':
     dependencies:
       '@backstage/config': 1.3.11
@@ -14017,6 +14638,21 @@ snapshots:
       - js-cookie
       - react-native
       - supports-color
+
+  '@backstage/frontend-plugin-api@0.18.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@backstage/config': 1.3.11
+      '@backstage/errors': 1.4.0
+      '@backstage/filter-predicates': 0.2.1
+      '@backstage/types': 1.2.2
+      '@backstage/version-bridge': 1.1.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@standard-schema/spec': 1.1.0
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      react-router-dom: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      use-sync-external-store: 1.7.0(react@18.3.1)
+    optionalDependencies:
+      '@types/react': 18.3.32
 
   '@backstage/frontend-plugin-api@1.0.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -14239,6 +14875,17 @@ snapshots:
       - sqlite3
       - supports-color
       - tedious
+
+  '@backstage/plugin-app-react@0.2.8(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/frontend-plugin-api': 0.18.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@material-ui/core': 4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      react-router-dom: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+    optionalDependencies:
+      '@types/react': 18.3.32
 
   '@backstage/plugin-app-react@0.3.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -14600,6 +15247,32 @@ snapshots:
       - react-native
       - supports-color
 
+  '@backstage/plugin-catalog-node@2.2.6(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-client': 1.16.4
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/errors': 1.4.0
+      '@backstage/plugin-catalog-common': 1.2.2
+      '@backstage/plugin-permission-common': 0.9.13
+      '@backstage/plugin-permission-node': 0.11.6(supports-color@8.1.1)
+      '@backstage/types': 1.2.2
+      '@opentelemetry/api': 1.9.1
+      lodash: 4.18.1
+      yaml: 2.9.1
+    transitivePeerDependencies:
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - sqlite3
+      - supports-color
+      - tedious
+
   '@backstage/plugin-catalog-node@3.0.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)':
     dependencies:
       '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
@@ -14625,6 +15298,52 @@ snapshots:
       - sqlite3
       - supports-color
       - tedious
+
+  '@backstage/plugin-catalog-react@3.3.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage/catalog-client': 1.16.4
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/core-compat-api': 0.5.16(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/core-components': 0.18.16(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/errors': 1.4.0
+      '@backstage/filter-predicates': 0.2.1
+      '@backstage/frontend-plugin-api': 0.18.2(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/integration-react': 1.3.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/plugin-permission-common': 0.9.13
+      '@backstage/plugin-permission-react': 0.5.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/types': 1.2.2
+      '@backstage/ui': 0.19.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/version-bridge': 1.1.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@material-ui/core': 4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@material-ui/icons': 4.11.3(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@material-ui/lab': 4.0.0-alpha.61(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@mui/material': 5.18.0(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@react-hookz/web': 24.0.4(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@remixicon/react': 4.8.0(react@18.3.1)
+      classnames: 2.5.1
+      lodash: 4.18.1
+      material-ui-popup-state: 5.3.7(@mui/material@5.18.0(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react@18.3.1)
+      qs: 6.16.1
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      react-router-dom: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-use: 17.6.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-window: 1.8.11(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      yaml: 2.9.1
+      zen-observable: 0.10.0
+      zod: 4.6.7
+    optionalDependencies:
+      '@backstage/frontend-test-utils': 1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@types/react': 18.3.32
+    transitivePeerDependencies:
+      - '@emotion/react'
+      - '@emotion/styled'
+      - '@types/react-dom'
+      - encoding
+      - js-cookie
+      - react-native
+      - supports-color
 
   '@backstage/plugin-catalog-react@4.0.0(@backstage/frontend-test-utils@1.0.0(@emotion/is-prop-valid@1.4.0)(@testing-library/dom@9.3.4)(@testing-library/react@14.3.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/jest@30.0.0)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1))(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1))(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(js-cookie@3.0.8)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
     dependencies:
@@ -14722,6 +15441,30 @@ snapshots:
       - js-cookie
       - react-native
       - supports-color
+
+  '@backstage/plugin-events-node@0.4.27(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/errors': 1.4.0
+      '@backstage/types': 1.2.2
+      '@types/content-type': 1.1.9
+      '@types/express': 4.17.25
+      content-type: 1.0.5
+      cross-fetch: 4.1.0
+      express: 4.22.3(supports-color@8.1.1)
+      uri-template: 2.0.0
+    transitivePeerDependencies:
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - sqlite3
+      - supports-color
+      - tedious
 
   '@backstage/plugin-events-node@0.5.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)':
     dependencies:
@@ -15622,6 +16365,44 @@ snapshots:
 
   '@backstage/types@1.2.2': {}
 
+  '@backstage/ui@0.17.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@backstage/version-bridge': 1.1.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@braintree/sanitize-url': 7.1.2
+      '@internationalized/date': 3.12.4
+      '@remixicon/react': 4.8.0(react@18.3.1)
+      '@tanstack/react-table': 8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      clsx: 2.1.1
+      marked: 15.0.12
+      react: 18.3.1
+      react-aria: 3.48.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-aria-components: 1.17.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-dom: 18.3.1(react@18.3.1)
+      react-router-dom: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-stately: 3.46.0(@types/react@18.3.32)(react@18.3.1)
+      use-sync-external-store: 1.7.0(react@18.3.1)
+    optionalDependencies:
+      '@types/react': 18.3.32
+
+  '@backstage/ui@0.19.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      '@backstage/version-bridge': 1.1.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@braintree/sanitize-url': 7.1.2
+      '@internationalized/date': 3.12.4
+      '@remixicon/react': 4.8.0(react@18.3.1)
+      '@tanstack/react-table': 8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      clsx: 2.1.1
+      marked: 15.0.12
+      react: 18.3.1
+      react-aria: 3.53.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-aria-components: 1.22.1(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-dom: 18.3.1(react@18.3.1)
+      react-router-dom: 6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-stately: 3.51.0(@types/react@18.3.32)(react@18.3.1)
+      use-sync-external-store: 1.7.0(react@18.3.1)
+    optionalDependencies:
+      '@types/react': 18.3.32
+
   '@backstage/ui@0.20.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@backstage/version-bridge': 1.1.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
@@ -16456,6 +17237,10 @@ snapshots:
 
   '@jsdevtools/ono@7.1.3': {}
 
+  '@jsdoc/salty@0.2.12':
+    dependencies:
+      lodash: 4.18.1
+
   '@jsep-plugin/assignment@1.4.0(jsep@1.6.0)':
     dependencies:
       jsep: 1.6.0
@@ -16721,6 +17506,13 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
       - react-native
+
+  '@material-table/exporters@1.2.21(@material-table/core@3.2.5(patch_hash=e9a198f14a78fdfb39976a3a24a0f77e4c0aa79ae8b464f355e05c9f20e2438e)(@date-io/core@1.3.13)(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))':
+    dependencies:
+      '@material-table/core': 3.2.5(patch_hash=e9a198f14a78fdfb39976a3a24a0f77e4c0aa79ae8b464f355e05c9f20e2438e)(@date-io/core@1.3.13)(@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      filefy: 0.1.11
+      jspdf: 4.2.1
+      jspdf-autotable: 5.0.9(jspdf@4.2.1)
 
   '@material-ui/core@4.12.4(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -19368,6 +20160,8 @@ snapshots:
       '@types/ms': 2.1.0
       '@types/node': 26.6.5
 
+  '@types/linkify-it@5.0.0': {}
+
   '@types/long@4.0.2': {}
 
   '@types/lunr@2.3.7': {}
@@ -19376,9 +20170,16 @@ snapshots:
 
   '@types/luxon@3.7.6': {}
 
+  '@types/markdown-it@14.2.0':
+    dependencies:
+      '@types/linkify-it': 5.0.0
+      '@types/mdurl': 2.0.0
+
   '@types/mdast@3.0.15':
     dependencies:
       '@types/unist': 2.0.11
+
+  '@types/mdurl@2.0.0': {}
 
   '@types/mime@1.3.5': {}
 
@@ -19411,6 +20212,8 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
+  '@types/pako@2.0.4': {}
+
   '@types/parse-json@4.0.2': {}
 
   '@types/parse5@6.0.3': {}
@@ -19428,6 +20231,9 @@ snapshots:
       '@types/node': 26.6.5
 
   '@types/qs@6.15.1': {}
+
+  '@types/raf@3.4.3':
+    optional: true
 
   '@types/ramda@0.30.2':
     dependencies:
@@ -20557,6 +21363,22 @@ snapshots:
 
   caniuse-lite@1.0.30001816: {}
 
+  canvg@3.0.11:
+    dependencies:
+      '@babel/runtime': 7.29.10
+      '@types/raf': 3.4.3
+      core-js: 3.50.0
+      raf: 3.4.1
+      regenerator-runtime: 0.13.11
+      rgbcolor: 1.0.1
+      stackblur-canvas: 2.7.0
+      svg-pathdata: 6.0.3
+    optional: true
+
+  catharsis@0.9.0:
+    dependencies:
+      lodash: 4.18.1
+
   ccount@2.0.1: {}
 
   chalk@2.4.2:
@@ -20678,6 +21500,8 @@ snapshots:
       wrap-ansi: 7.0.0
 
   clone@1.0.4: {}
+
+  clone@2.1.2: {}
 
   clsx@1.2.1: {}
 
@@ -21007,6 +21831,11 @@ snapshots:
   css-in-js-utils@3.1.0:
     dependencies:
       hyphenate-style-name: 1.1.0
+
+  css-line-break@2.1.0:
+    dependencies:
+      utrie: 1.0.2
+    optional: true
 
   css-loader@6.11.0(@rspack/core@1.7.12(@swc/helpers@0.5.23))(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3)):
     dependencies:
@@ -22090,6 +22919,8 @@ snapshots:
 
   event-target-shim@5.0.1: {}
 
+  eventemitter2@6.4.9: {}
+
   eventemitter3@3.1.2: {}
 
   eventemitter3@4.0.7: {}
@@ -22291,6 +23122,12 @@ snapshots:
 
   fast-memoize@2.5.2: {}
 
+  fast-png@6.4.0:
+    dependencies:
+      '@types/pako': 2.0.4
+      iobuffer: 5.4.0
+      pako: 2.2.0
+
   fast-shallow-equal@1.0.0: {}
 
   fast-uri@3.1.9: {}
@@ -22337,6 +23174,8 @@ snapshots:
 
   fecha@4.2.3: {}
 
+  fflate@0.8.4: {}
+
   figures@3.2.0:
     dependencies:
       escape-string-regexp: 1.0.5
@@ -22346,6 +23185,8 @@ snapshots:
       flat-cache: 3.2.0
 
   file-uri-to-path@1.0.0: {}
+
+  filefy@0.1.11: {}
 
   filesize@8.0.7: {}
 
@@ -22899,6 +23740,8 @@ snapshots:
       safe-buffer: 5.2.1
       to-buffer: 1.2.2
 
+  hash-it@6.0.1: {}
+
   hash.js@1.1.7:
     dependencies:
       inherits: 2.0.4
@@ -23052,6 +23895,12 @@ snapshots:
     optionalDependencies:
       '@rspack/core': 1.7.12(@swc/helpers@0.5.23)
       webpack: 5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3)
+
+  html2canvas@1.4.1:
+    dependencies:
+      css-line-break: 2.1.0
+      text-segmentation: 1.0.3
+    optional: true
 
   htmlparser2@6.1.0:
     dependencies:
@@ -23224,6 +24073,17 @@ snapshots:
 
   indent-string@4.0.0: {}
 
+  infinispan@0.13.0(supports-color@8.1.1):
+    dependencies:
+      buffer-xor: 2.0.2
+      jsdoc: 4.0.5
+      log4js: 6.9.1(supports-color@8.1.1)
+      protobufjs: 7.6.6
+      underscore: 1.13.8
+      urllib: 4.9.1
+    transitivePeerDependencies:
+      - supports-color
+
   infinispan@0.16.3(supports-color@8.1.1):
     dependencies:
       buffer-xor: 2.0.2
@@ -23284,6 +24144,8 @@ snapshots:
   invariant@2.2.4:
     dependencies:
       loose-envify: 1.4.0
+
+  iobuffer@5.4.0: {}
 
   iovalkey@0.3.3(supports-color@8.1.1):
     dependencies:
@@ -23973,6 +24835,8 @@ snapshots:
 
   jiti@2.4.2: {}
 
+  jose@5.10.0: {}
+
   jose@6.3.1: {}
 
   js-cookie@3.0.8: {}
@@ -23996,6 +24860,28 @@ snapshots:
   js-yaml@5.5.0:
     dependencies:
       argparse: 3.0.3
+
+  js2xmlparser@4.0.2:
+    dependencies:
+      xmlcreate: 2.0.4
+
+  jsdoc@4.0.5:
+    dependencies:
+      '@babel/parser': 7.29.9
+      '@jsdoc/salty': 0.2.12
+      '@types/markdown-it': 14.2.0
+      bluebird: 3.7.2
+      catharsis: 0.9.0
+      escape-string-regexp: 2.0.0
+      js2xmlparser: 4.0.2
+      klaw: 3.0.0
+      markdown-it: 14.3.3
+      markdown-it-anchor: 8.6.7(@types/markdown-it@14.2.0)(markdown-it@14.3.3)
+      marked: 4.3.0
+      mkdirp: 1.0.4
+      requizzle: 0.2.4
+      strip-json-comments: 3.1.1
+      underscore: 1.13.8
 
   jsdom@27.4.0(@noble/hashes@1.8.0)(supports-color@8.1.1):
     dependencies:
@@ -24068,6 +24954,13 @@ snapshots:
     dependencies:
       foreach: 2.0.6
 
+  json-rules-engine@7.3.1:
+    dependencies:
+      clone: 2.1.2
+      eventemitter2: 6.4.9
+      hash-it: 6.0.1
+      jsonpath-plus: 10.4.0
+
   json-schema-compare@0.2.2:
     dependencies:
       lodash: 4.18.1
@@ -24135,6 +25028,21 @@ snapshots:
       lodash.once: 4.1.1
       ms: 2.1.3
       semver: 7.8.5
+
+  jspdf-autotable@5.0.9(jspdf@4.2.1):
+    dependencies:
+      jspdf: 4.2.1
+
+  jspdf@4.2.1:
+    dependencies:
+      '@babel/runtime': 7.29.10
+      fast-png: 6.4.0
+      fflate: 0.8.4
+    optionalDependencies:
+      canvg: 3.0.11
+      core-js: 3.50.0
+      dompurify: 3.5.0
+      html2canvas: 1.4.1
 
   jss-plugin-camel-case@10.10.0:
     dependencies:
@@ -24221,6 +25129,10 @@ snapshots:
   khroma@2.1.0: {}
 
   kind-of@6.0.3: {}
+
+  klaw@3.0.0:
+    dependencies:
+      graceful-fs: 4.2.11
 
   kleur@3.0.3: {}
 
@@ -24436,6 +25348,11 @@ snapshots:
   make-dir@4.0.0:
     dependencies:
       semver: 7.8.5
+
+  markdown-it-anchor@8.6.7(@types/markdown-it@14.2.0)(markdown-it@14.3.3):
+    dependencies:
+      '@types/markdown-it': 14.2.0
+      markdown-it: 14.3.3
 
   markdown-it@14.3.3:
     dependencies:
@@ -24948,6 +25865,8 @@ snapshots:
   minipass@7.1.3: {}
 
   mkdirp-classic@0.5.3: {}
+
+  mkdirp@1.0.4: {}
 
   mockttp@4.6.5(supports-color@8.1.1):
     dependencies:
@@ -25494,6 +26413,8 @@ snapshots:
 
   pako@1.0.11: {}
 
+  pako@2.2.0: {}
+
   param-case@3.0.4:
     dependencies:
       dot-case: 3.0.4
@@ -25639,6 +26560,9 @@ snapshots:
   pct-encode@1.0.3: {}
 
   pend@1.2.0: {}
+
+  performance-now@2.1.0:
+    optional: true
 
   pg-cloudflare@1.4.1:
     optional: true
@@ -26126,6 +27050,11 @@ snapshots:
   quick-lru@5.1.1: {}
 
   raf-schd@4.0.3: {}
+
+  raf@3.4.1:
+    dependencies:
+      performance-now: 2.1.0
+    optional: true
 
   railroad-diagrams@1.0.0: {}
 
@@ -26717,6 +27646,9 @@ snapshots:
       hastscript: 9.0.1
       parse-entities: 4.0.2
 
+  regenerator-runtime@0.13.11:
+    optional: true
+
   regexp.prototype.flags@1.5.4:
     dependencies:
       call-bind: 1.0.9
@@ -26791,6 +27723,10 @@ snapshots:
 
   requires-port@1.0.0: {}
 
+  requizzle@0.2.4:
+    dependencies:
+      lodash: 4.18.1
+
   reselect@5.3.0: {}
 
   resize-observer-polyfill@1.5.1: {}
@@ -26850,6 +27786,9 @@ snapshots:
   rfc4648@1.5.4: {}
 
   rfdc@1.4.1: {}
+
+  rgbcolor@1.0.1:
+    optional: true
 
   rifm@0.7.0(react@18.3.1):
     dependencies:
@@ -27338,6 +28277,9 @@ snapshots:
     dependencies:
       escape-string-regexp: 2.0.0
 
+  stackblur-canvas@2.7.0:
+    optional: true
+
   stackframe@1.3.4: {}
 
   stacktrace-gps@3.1.2:
@@ -27569,6 +28511,9 @@ snapshots:
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
+  svg-pathdata@6.0.3:
+    optional: true
+
   svgo@2.8.4:
     dependencies:
       commander: 7.2.0
@@ -27780,6 +28725,11 @@ snapshots:
       - react-native-b4a
 
   text-hex@1.0.0: {}
+
+  text-segmentation@1.0.3:
+    dependencies:
+      utrie: 1.0.2
+    optional: true
 
   text-table@0.2.0: {}
 
@@ -28218,6 +29168,11 @@ snapshots:
 
   utils-merge@1.0.1: {}
 
+  utrie@1.0.2:
+    dependencies:
+      base64-arraybuffer: 1.0.2
+    optional: true
+
   uuid@11.1.1: {}
 
   uvu@0.5.6:
@@ -28540,6 +29495,8 @@ snapshots:
   xml@1.0.1: {}
 
   xmlchars@2.2.0: {}
+
+  xmlcreate@2.0.4: {}
 
   xtend@4.0.2: {}
 

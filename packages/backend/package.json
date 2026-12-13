@@ -16,7 +16,14 @@
     "build-image": "docker build ../.. -f Dockerfile --tag backstage"
   },
   "dependencies": {
+    "@backstage-community/plugin-tech-insights-backend": "^3.1.0",
+    "@backstage-community/plugin-tech-insights-backend-module-jsonfc": "^0.10.0",
+    "@backstage-community/plugin-tech-insights-node": "^2.9.0",
     "@backstage/backend-defaults": "^0.19.0",
+    "@backstage/backend-plugin-api": "^1.12.0",
+    "@backstage/catalog-client": "^1.16.4",
+    "@backstage/catalog-model": "^1.10.3",
+    "@backstage/integration": "^2.3.0",
     "@backstage/plugin-app-backend": "^0.5.19",
     "@backstage/plugin-auth-backend": "^0.31.0",
     "@backstage/plugin-auth-backend-module-guest-provider": "^0.2.24",
@@ -24,6 +31,7 @@
     "@backstage/plugin-catalog-backend-module-ai-model": "^0.1.5",
     "@backstage/plugin-catalog-backend-module-github": "^0.14.1",
     "@backstage/plugin-catalog-backend-module-logs": "^0.1.27",
+    "@backstage/plugin-catalog-node": "^3.0.0",
     "@backstage/plugin-kubernetes-backend": "^0.21.12",
     "@backstage/plugin-mcp-actions-backend": "^0.2.3",
     "@backstage/plugin-permission-backend": "^0.7.17",

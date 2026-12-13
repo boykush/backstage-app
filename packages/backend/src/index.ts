@@ -55,4 +55,11 @@ backend.add(import('@backstage/plugin-kubernetes-backend'));
 // mcp actions plugin
 backend.add(import('@backstage/plugin-mcp-actions-backend'));
 
+// tech insights: whether each repository's main branch passes its checks
+backend.add(import('@backstage-community/plugin-tech-insights-backend'));
+backend.add(
+  import('@backstage-community/plugin-tech-insights-backend-module-jsonfc'),
+);
+backend.add(import('./modules/mainCiFactRetriever'));
+
 backend.start();

@@ -206,3 +206,25 @@ permission:
 mcpActions:
   name: 'My Company Backstage' # defaults to "backstage"
   description: 'Tools for managing your software catalog and exploring your developer portal' # optional
+
+# Whether each repository's main branch passes its GitHub checks, collected by
+# packages/backend/src/modules/mainCiFactRetriever.ts and listed at /tech-insights.
+techInsights:
+  factRetrievers:
+    mainCiRetriever:
+      cadence: '*/10 * * * *'
+      initialDelay: { seconds: 60 }
+      lifecycle: { maxItems: 1 }
+  factChecker:
+    checks:
+      mainCiPassing:
+        type: json-rules-engine
+        name: CI on main
+        description: Every check run on the latest commit of main passed (a running one counts as not yet)
+        factIds: [mainCiRetriever]
+        rule:
+          conditions:
+            all:
+              - fact: mainCiPassing
+                operator: equal
+                value: true
