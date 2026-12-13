@@ -1,0 +1,6 @@
+# Read by the image scan in .github/workflows/image.yml. Each entry expires, so the
+# scan fails again and the reason gets checked anew.
+
+# react-router 6.30.6, through the app: fixed only in 7.18.3 and 8.3.1, and Backstage
+# still requires 6. The app is served behind Cloudflare Access to its owner alone.
+CVE-2026-139998 exp:2027-03-13
