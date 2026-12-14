@@ -11,7 +11,7 @@ export const techInsightsPage: FrontendFeature =
       techInsightsPlugin.getExtension('page:tech-insights').override({
         params: {
           loader: async () =>
-            compatWrapper(<TechInsightsScorecardPage badge dense />),
+            compatWrapper(<TechInsightsScorecardPage badge />),
         },
       }),
     ],
