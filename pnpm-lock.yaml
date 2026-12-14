@@ -193,7 +193,7 @@ importers:
         version: 3.1.0(@swc/core@1.16.18(@swc/helpers@0.5.23))(@types/node@24.19.2)(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
       '@backstage-community/plugin-tech-insights-backend-module-jsonfc':
         specifier: ^0.10.0
-        version: 0.10.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+        version: 0.10.1(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
       '@backstage-community/plugin-tech-insights-node':
         specifier: ^2.9.0
         version: 2.9.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
@@ -734,14 +734,20 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
-  '@backstage-community/plugin-tech-insights-backend-module-jsonfc@0.10.0':
-    resolution: {integrity: sha512-KsTAN8wQ0MeMAzwPJYcofKZ1ijXHxtCn3pdA2kLUwPlYdTbHc2ibirU3lMyo7Hhpq/i28Pq2fIJJQZV1Up6tSw==}
+  '@backstage-community/plugin-tech-insights-backend-module-jsonfc@0.10.1':
+    resolution: {integrity: sha512-eHluOTl7bUUK28qUfsrU7WNxNUIuN8JnNEngg4yOHHn5BiRKiyTE5QxdQ5C4/FIT3Dsic99erxumpyAFElBkMA==}
 
   '@backstage-community/plugin-tech-insights-backend@3.1.0':
     resolution: {integrity: sha512-EZa4/k+XiC0lWNH6rec5Z3jbNaxOzQPIbOmwlV2kOoPkZS1u+O/QNQviKl20Q63Femln1LT9ZyJ2jTm7ujDO+Q==}
 
   '@backstage-community/plugin-tech-insights-common@0.11.0':
     resolution: {integrity: sha512-deknUuN57fi4uOxiSgTeKBtcUWxob6wgNnpJ1dY3M4z2c9z1L1zMxI7hQd3lYOnoXiZjb1eOCmuWCEjq1v0g3A==}
+
+  '@backstage-community/plugin-tech-insights-common@0.11.1':
+    resolution: {integrity: sha512-vSifFCVxKstaK4tzzelDuJfzWhxzrUqjOtLrTmwZn/VacjxIR0GoGxJ2XL//jdE32WTh+pR+1T6qE03a9D2sFg==}
+
+  '@backstage-community/plugin-tech-insights-node@2.10.0':
+    resolution: {integrity: sha512-6Qfel2yVWV9SwbC5UnzLgFGZe9nW0ua8yBHmcOwo0aQUCMn79C7DLrGvq8AX9YcKtdTrJvQTf/Sr5ELaO3DE6g==}
 
   '@backstage-community/plugin-tech-insights-node@2.9.0':
     resolution: {integrity: sha512-0NYhonXBrlBgNpUWh77lhDjIUgxvry1ypfhp203mwlb/scQupxk998wr9bMrgV8teRHYP7gJNP+ppH82Y9Me9A==}
@@ -13075,10 +13081,10 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@backstage-community/plugin-tech-insights-backend-module-jsonfc@0.10.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+  '@backstage-community/plugin-tech-insights-backend-module-jsonfc@0.10.1(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
     dependencies:
-      '@backstage-community/plugin-tech-insights-common': 0.11.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
-      '@backstage-community/plugin-tech-insights-node': 2.9.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage-community/plugin-tech-insights-common': 0.11.1(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage-community/plugin-tech-insights-node': 2.10.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
       '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
       '@backstage/catalog-model': 1.10.3
       '@backstage/config': 1.3.11
@@ -13164,6 +13170,61 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       luxon: 3.7.2
       qs: 6.16.1
+    transitivePeerDependencies:
+      - '@types/react'
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react
+      - react-dom
+      - react-router-dom
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage-community/plugin-tech-insights-common@0.11.1(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/core-plugin-api': 1.13.0(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+      '@backstage/errors': 1.4.0
+      '@backstage/plugin-permission-common': 0.9.13
+      '@backstage/types': 1.2.2
+      '@types/luxon': 3.7.6
+      fast-json-stable-stringify: 2.1.0
+      luxon: 3.7.2
+      qs: 6.16.1
+    transitivePeerDependencies:
+      - '@types/react'
+      - better-sqlite3
+      - encoding
+      - mariadb
+      - mysql
+      - mysql2
+      - pg
+      - pg-native
+      - pg-query-stream
+      - react
+      - react-dom
+      - react-router-dom
+      - sqlite3
+      - supports-color
+      - tedious
+
+  '@backstage-community/plugin-tech-insights-node@2.10.0(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)':
+    dependencies:
+      '@backstage-community/plugin-tech-insights-common': 0.11.1(@types/react@18.3.32)(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)
+      '@backstage/backend-plugin-api': 1.12.0(better-sqlite3@12.11.1)(mysql2@3.24.6(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
+      '@backstage/catalog-model': 1.10.3
+      '@backstage/config': 1.3.11
+      '@backstage/types': 1.2.2
+      '@types/luxon': 3.7.6
+      luxon: 3.7.2
     transitivePeerDependencies:
       - '@types/react'
       - better-sqlite3
