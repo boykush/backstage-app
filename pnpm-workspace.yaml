@@ -72,6 +72,9 @@ overrides:
   # mermaid 11 (through techdocs-addon-mermaid, which asks for ^11.6.0) pins katex ^0.16.47, and no 0.16.x
   # is fixed. mermaid 12 moved to katex ^0.18.0 for the same calls, so 0.18 stays inside what mermaid uses.
   'katex@>=0.11.0 <0.18.2': '>=0.18.2 <0.19.0'
+  # @backstage/backend-defaults and others pin node-forge 1.4.4 (exact), so the lockfile alone cannot move it.
+  # 1.4.6 is the newest 1.4 and inside the release-age window; 1.5.0 is not yet.
+  'node-forge@<1.4.6': ^1.4.6
   # Only @material-table/core (Backstage's tables) and build tooling still ask for these, and no
   # uuid before 11.1.1 is fixed. material-table's one call is patched to the named export below.
   'uuid@<11.1.1': ^11.1.1
