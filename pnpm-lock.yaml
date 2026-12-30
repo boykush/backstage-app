@@ -25,7 +25,7 @@ overrides:
   minimatch@>=7.0.0 <11.0.8: ^11.0.8
   glob@>=13.0.5 <14.0.6: ^14.0.6
   katex@>=0.11.0 <0.18.2: '>=0.18.2 <0.19.0'
-  node-forge@<1.4.6: ^1.4.6
+  node-forge@<1.5.0: ^1.5.0
   uuid@<11.1.1: ^11.1.1
   '@trendyol-js/openstack-swift-sdk': link:./stubs/openstack-swift-sdk
 
@@ -9380,8 +9380,8 @@ packages:
       encoding:
         optional: true
 
-  node-forge@1.4.6:
-    resolution: {integrity: sha512-TfSckJ2cQVc0278DYavJwgd0CZPs7RJQa+2C4djhAgfkw7WFUnSN6XxappCOylq55VBJKKI+7sHM5IdolkXjDg==}
+  node-forge@1.5.0:
+    resolution: {integrity: sha512-tgu4P1sZf7VLoFb6MYApMTG1R2wEItBN7GFtY180fgwO7ePGH7yIzRK97YsRiRJJZZTwEFOHnz+naCvz8DJgMQ==}
     engines: {node: '>= 6.13.0'}
 
   node-gyp-build@4.8.4:
@@ -13350,7 +13350,7 @@ snapshots:
       minimatch: 11.0.12
       mysql2: 3.27.0(@types/node@24.19.2)
       node-fetch: 2.7.0
-      node-forge: 1.4.6
+      node-forge: 1.5.0
       p-limit: 3.1.0
       path-to-regexp: 8.4.2
       pg: 8.23.1
@@ -13442,7 +13442,7 @@ snapshots:
       minimatch: 11.0.12
       mysql2: 3.27.0(@types/node@24.19.2)
       node-fetch: 2.7.0
-      node-forge: 1.4.6
+      node-forge: 1.5.0
       p-limit: 3.1.0
       path-to-regexp: 8.4.2
       pg: 8.23.1
@@ -26037,7 +26037,7 @@ snapshots:
     dependencies:
       whatwg-url: 5.0.0
 
-  node-forge@1.4.6: {}
+  node-forge@1.5.0: {}
 
   node-gyp-build@4.8.4:
     optional: true
@@ -27947,7 +27947,7 @@ snapshots:
   selfsigned@2.4.1:
     dependencies:
       '@types/node-forge': 1.3.14
-      node-forge: 1.4.6
+      node-forge: 1.5.0
 
   selfsigned@5.5.0:
     dependencies:
