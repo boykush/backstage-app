@@ -14,7 +14,7 @@ overrides:
   basic-ftp@^5.0.2: ^6.2.1
   mockttp@^3.13.0: ^4.6.5
   cross-spawn: ^7.1.2
-  tar: ^8.0.2
+  tar: ^8.2.1
   websocket-driver: ^0.8.0
   ws: ^8.23.0
   http-proxy-middleware@^2.0.0: ^2.0.12
@@ -22,8 +22,9 @@ overrides:
   '@octokit/request@<8.4.1': ^8.4.1
   '@octokit/request-error@<5.1.1': ^5.1.1
   '@octokit/plugin-paginate-rest@<9.2.2': ^9.2.2
-  minimatch@>=7.0.0 <11.0.8: ^11.0.8
-  glob@>=13.0.5 <14.0.6: ^14.0.6
+  minimatch@>=7.0.0 <11.0.25: ^11.0.25
+  glob@>=13.0.5 <15.0.5: ^15.0.5
+  js-yaml@>=4.0.0 <4.3.3: ^4.3.3
   katex@>=0.11.0 <0.18.2: '>=0.18.2 <0.19.0'
   node-forge@<1.5.0: ^1.5.0
   uuid@<11.1.1: ^11.1.1
@@ -2102,8 +2103,8 @@ packages:
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
     engines: {node: '>=12'}
 
-  '@isaacs/nonrecursive-glob-match@1.1.0':
-    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+  '@isaacs/nonrecursive-glob-match@1.1.13':
+    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
   '@istanbuljs/load-nyc-config@1.1.0':
     resolution: {integrity: sha512-VjeHSlIzpv/NyD3N0YuHfXOPDIixcA1q2ZV98wsMqcYlPmv2n3Yb2lYP9XMElnaFVXg5A7YLTeLu6V84uQDjmQ==}
@@ -5502,8 +5503,8 @@ packages:
   brace-expansion@2.1.7:
     resolution: {integrity: sha512-uZbew1NqdmPDTMJ8ah1y+b+9QEJrfkXFk3RcTQw3X0jW/xRUvFKsg1CfQdSYGdTbXZWExtU3J3ccxtnfw1Fi0g==}
 
-  brace-expansion@5.1.4:
-    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -7394,9 +7395,9 @@ packages:
     deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
-  glob@14.0.9:
-    resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
-    engines: {node: 18 || 20 || >=22}
+  glob@15.0.17:
+    resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
+    engines: {node: 20 || >=22}
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
@@ -8366,16 +8367,16 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@3.15.2:
-    resolution: {integrity: sha512-6EuL879VkRA+1Cz578mKMiKvjPNEuk6+r1JaFzoSWejZmtf7xWbIyw1e3KkxlkzTIt9Taw6JBhEppG7utc1P+w==}
+  js-yaml@3.15.3:
+    resolution: {integrity: sha512-QsPdBRWuIiRWy9ig+QjZEKaDTc89F1q8fvfiT2ZKPEm0iZbIxsL3zeivFQY0qyGNIartbFz2UEm8RGgMU5mVBQ==}
     hasBin: true
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
-  js-yaml@5.5.0:
-    resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+  js-yaml@5.6.1:
+    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
     hasBin: true
 
   js2xmlparser@4.0.2:
@@ -9127,8 +9128,8 @@ packages:
   minimalistic-crypto-utils@1.0.1:
     resolution: {integrity: sha512-JIYlbt6g8i5jKfJ3xz7rF0LXmv2TkDxBLUkiBeZ7bAx4GnnNMr8xFpGnOxn6GhTEHx3SjRrZEoU+j04prX1ktg==}
 
-  minimatch@11.0.12:
-    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
+  minimatch@11.0.28:
+    resolution: {integrity: sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -9734,9 +9735,9 @@ packages:
     resolution: {integrity: sha512-Xa4Nw17FS9ApQFJ9umLiJS4orGjm7ZzwUrwamcGQuHSzDyth9boKDaycYdDcZDuqYATXw4HFXgaqWTctW/v1HA==}
     engines: {node: '>=16 || 14 >=14.18'}
 
-  path-scurry@3.0.3:
-    resolution: {integrity: sha512-Ie3c3F+7WJOUCr0r8V8uEunY5Sj4PGFDoBZvFw7JmHJs/+H5GZK+GsIM8tHMcZy7c27Zj+U1NOcVzqlC7tBJpg==}
-    engines: {node: 18 || 20 || >=22}
+  path-scurry@4.1.6:
+    resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
+    engines: {node: 20 || >=22}
 
   path-to-regexp@0.1.13:
     resolution: {integrity: sha512-A/AGNMFN3c8bOlvV9RreMdrv7jsmF9XIfDeCd87+I8RNg6s78BhJxMu69NEMHBSJFxKidViTEdruRwEk/WIKqA==}
@@ -11506,8 +11507,8 @@ packages:
   tar-stream@3.2.2:
     resolution: {integrity: sha512-+8NeqHRjQWH9nYlwo2gamAMImZCVzI4UoEgDpWorBt9OEfppiZn+uSkskzQKPWIZyji/C8fpWO7u69G0DX0tbg==}
 
-  tar@8.1.5:
-    resolution: {integrity: sha512-59kJNNa8gqGzB/R+qFijxZx6HY0ItDoEutkEG9BY00b4vbJ9F3QdP4jLg9LkP6sG0fPSBL9wVSCrEhFRHEbjaA==}
+  tar@8.2.3:
+    resolution: {integrity: sha512-we+Kl9CewW7UKfWyucbG0RaTM19pAroyV7nb1+/nW39rv04rj3Re08IAdsSACxGDbQLWbwTDuToWT0nWVJHBeQ==}
     engines: {node: '>=22'}
 
   tarn@3.1.2:
@@ -12320,12 +12321,12 @@ snapshots:
     dependencies:
       '@jsdevtools/ono': 7.1.3
       '@types/json-schema': 7.0.15
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
 
   '@apidevtools/json-schema-ref-parser@14.2.1(@types/json-schema@7.0.15)':
     dependencies:
       '@types/json-schema': 7.0.15
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
 
   '@apidevtools/openapi-schemas@2.1.0': {}
 
@@ -12401,7 +12402,7 @@ snapshots:
       ajv: 8.20.0
       ajv-errors: 3.0.0(ajv@8.20.0)
       ajv-formats: 2.1.1
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       jsonpath-plus: 10.4.0
       node-fetch: 2.6.7
     transitivePeerDependencies:
@@ -13347,7 +13348,7 @@ snapshots:
       lodash: 4.18.1
       logform: 2.7.0
       luxon: 3.7.2
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       mysql2: 3.27.0(@types/node@24.19.2)
       node-fetch: 2.7.0
       node-forge: 1.5.0
@@ -13359,7 +13360,7 @@ snapshots:
       rate-limit-redis: 4.3.1(express-rate-limit@8.7.1(express@4.22.3(supports-color@8.1.1))(supports-color@8.1.1))
       raw-body: 2.5.3
       selfsigned: 2.4.1
-      tar: 8.1.5
+      tar: 8.2.3
       triple-beam: 1.4.1
       winston: 3.19.0
       winston-transport: 4.9.0
@@ -13439,7 +13440,7 @@ snapshots:
       lodash: 4.18.1
       logform: 2.7.0
       luxon: 3.7.2
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       mysql2: 3.27.0(@types/node@24.19.2)
       node-fetch: 2.7.0
       node-forge: 1.5.0
@@ -13451,7 +13452,7 @@ snapshots:
       rate-limit-redis: 4.3.1(express-rate-limit@8.7.1(express@4.22.3(supports-color@8.1.1))(supports-color@8.1.1))
       raw-body: 2.5.3
       selfsigned: 2.4.1
-      tar: 8.1.5
+      tar: 8.2.3
       triple-beam: 1.4.1
       winston: 3.19.0
       winston-transport: 4.9.0
@@ -13734,7 +13735,7 @@ snapshots:
       '@backstage/errors': 1.4.1
       cleye: 2.7.0
       fs-extra: 11.4.1
-      glob: 14.0.9
+      glob: 15.0.17
       inquirer: 8.2.7(@types/node@24.19.2)
       proper-lockfile: 4.1.2
       yaml: 2.9.1
@@ -13777,7 +13778,7 @@ snapshots:
       eslint-webpack-plugin: 4.2.0(eslint@8.57.1(supports-color@8.1.1))(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       fork-ts-checker-webpack-plugin: 9.1.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       fs-extra: 11.4.1
-      glob: 14.0.9
+      glob: 15.0.17
       html-webpack-plugin: 5.6.8(@rspack/core@1.7.12(@swc/helpers@0.5.23))(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       lodash: 4.18.1
       mini-css-extract-plugin: 2.10.2(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
@@ -13799,7 +13800,7 @@ snapshots:
       shell-quote: 1.12.0
       style-loader: 3.3.4(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       swc-loader: 0.2.7(@swc/core@1.16.18(@swc/helpers@0.5.23))(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
-      tar: 8.1.5
+      tar: 8.2.3
       ts-checker-rspack-plugin: 1.7.1(@rspack/core@1.7.12(@swc/helpers@0.5.23))(typescript@5.9.3)
       ts-morph: 24.0.0
       util: 0.12.5
@@ -13883,7 +13884,7 @@ snapshots:
       eslint-webpack-plugin: 4.2.0(eslint@8.57.1(supports-color@8.1.1))(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       fork-ts-checker-webpack-plugin: 9.1.0(typescript@5.9.3)(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       fs-extra: 11.4.1
-      glob: 14.0.9
+      glob: 15.0.17
       html-webpack-plugin: 5.6.8(@rspack/core@1.7.12(@swc/helpers@0.5.23))(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       lodash: 4.18.1
       mini-css-extract-plugin: 2.10.2(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
@@ -13905,7 +13906,7 @@ snapshots:
       shell-quote: 1.12.0
       style-loader: 3.3.4(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
       swc-loader: 0.2.7(@swc/core@1.16.18(@swc/helpers@0.5.23))(webpack@5.111.1(@swc/core@1.16.18(@swc/helpers@0.5.23))(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.30))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.30)(svgo@2.8.4)(uglify-js@3.19.3))
-      tar: 8.1.5
+      tar: 8.2.3
       ts-checker-rspack-plugin: 1.7.1(@rspack/core@1.7.12(@swc/helpers@0.5.23))(typescript@5.9.3)
       ts-morph: 24.0.0
       util: 0.12.5
@@ -14018,7 +14019,7 @@ snapshots:
       '@backstage/cli-node': 0.3.6(@swc/core@1.16.18(@swc/helpers@0.5.23))
       cleye: 2.7.0
       fs-extra: 11.4.1
-      minimatch: 11.0.12
+      minimatch: 11.0.28
     transitivePeerDependencies:
       - '@swc/core'
 
@@ -14062,7 +14063,7 @@ snapshots:
       chalk: 4.1.2
       cleye: 2.7.0
       fs-extra: 11.4.1
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       ora: 5.4.1
       replace-in-file: 7.2.0
       semver: 7.8.5
@@ -14131,7 +14132,7 @@ snapshots:
       cleye: 2.7.0
       cross-fetch: 4.1.0
       fs-extra: 11.4.1
-      glob: 14.0.9
+      glob: 15.0.17
       jest: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
       jest-css-modules: 2.1.0
       sucrase: 3.35.1
@@ -14201,7 +14202,7 @@ snapshots:
       eslint-plugin-react-hooks: 5.2.0(eslint@8.57.1(supports-color@8.1.1))
       eslint-plugin-unused-imports: 4.4.1(@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))
       fs-extra: 11.4.1
-      glob: 14.0.9
+      glob: 15.0.17
       jest: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
       jest-css-modules: 2.1.0
       pirates: 4.0.7
@@ -14290,7 +14291,7 @@ snapshots:
       eslint-plugin-react-hooks: 5.2.0(eslint@8.57.1(supports-color@8.1.1))
       eslint-plugin-unused-imports: 4.4.1(@typescript-eslint/eslint-plugin@8.71.2(@typescript-eslint/parser@8.71.2(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))
       fs-extra: 11.4.1
-      glob: 14.0.9
+      glob: 15.0.17
       jest: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
       jest-css-modules: 2.1.0
       pirates: 4.0.7
@@ -14495,7 +14496,7 @@ snapshots:
       d3-selection: 3.0.0
       d3-shape: 3.2.0
       d3-zoom: 3.0.0
-      js-yaml: 5.5.0
+      js-yaml: 5.6.1
       linkify-react: 4.4.0(linkifyjs@4.4.0)(react@18.3.1)
       linkifyjs: 4.4.0
       lodash: 4.18.1
@@ -14558,7 +14559,7 @@ snapshots:
   '@backstage/eslint-plugin@0.3.4':
     dependencies:
       '@manypkg/get-packages': 1.1.3
-      minimatch: 11.0.12
+      minimatch: 11.0.28
 
   '@backstage/filter-predicates@0.1.5':
     dependencies:
@@ -15002,7 +15003,7 @@ snapshots:
       lodash: 4.18.1
       luxon: 3.7.2
       matcher: 4.0.0
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       passport: 0.7.0
       zod: 4.6.7
       zod-validation-error: 5.0.0(zod@4.6.7)
@@ -15116,7 +15117,7 @@ snapshots:
       '@octokit/webhooks-types': 7.6.1
       git-url-parse: 15.0.0
       lodash: 4.18.1
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       octokit: 3.2.2
     transitivePeerDependencies:
       - '@backstage/backend-test-utils'
@@ -15178,11 +15179,11 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       fs-extra: 11.4.1
       git-url-parse: 15.0.0
-      glob: 14.0.9
+      glob: 15.0.17
       knex: 3.3.0(better-sqlite3@12.11.1)(mysql2@3.27.0(@types/node@24.19.2))(pg@8.23.1)(supports-color@8.1.1)
       lodash: 4.18.1
       luxon: 3.7.2
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       p-limit: 3.1.0
       prom-client: 15.1.3
       yaml: 2.9.1
@@ -15671,7 +15672,7 @@ snapshots:
       '@xterm/addon-fit': 0.11.0
       '@xterm/xterm': 5.5.0
       cronstrue: 2.59.0
-      js-yaml: 5.5.0
+      js-yaml: 5.6.1
       kubernetes-models: 4.5.1
       lodash: 4.18.1
       luxon: 3.7.2
@@ -15736,7 +15737,7 @@ snapshots:
       '@modelcontextprotocol/sdk': 1.32.1(@cfworker/json-schema@4.1.1)(supports-color@8.1.1)(zod@4.6.7)
       express: 4.22.3(supports-color@8.1.1)
       express-promise-router: 4.1.1(@types/express@4.17.25)(express@4.22.3(supports-color@8.1.1))
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       zod: 4.6.7
     transitivePeerDependencies:
       - '@backstage/backend-test-utils'
@@ -16192,7 +16193,7 @@ snapshots:
       fs-extra: 11.4.1
       git-url-parse: 15.0.0
       hpagent: 1.2.0
-      js-yaml: 5.5.0
+      js-yaml: 5.6.1
       json5: 2.2.3
       mime-types: 2.1.35
       p-limit: 3.1.0
@@ -16739,7 +16740,7 @@ snapshots:
       globals: 13.24.0
       ignore: 5.3.2
       import-fresh: 3.3.1
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       minimatch: 3.1.5
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
@@ -16991,14 +16992,14 @@ snapshots:
       wrap-ansi: 8.1.0
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
-  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+  '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
   '@istanbuljs/load-nyc-config@1.1.0':
     dependencies:
       camelcase: 5.3.1
       find-up: 4.1.0
       get-package-type: 0.1.0
-      js-yaml: 3.15.2
+      js-yaml: 3.15.3
       resolve-from: 5.0.0
 
   '@istanbuljs/schema@0.1.6': {}
@@ -17124,7 +17125,7 @@ snapshots:
       chalk: 4.1.2
       collect-v8-coverage: 1.0.3
       exit-x: 0.2.2
-      glob: 14.0.9
+      glob: 15.0.17
       graceful-fs: 4.2.11
       istanbul-lib-coverage: 3.2.2
       istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
@@ -17442,7 +17443,7 @@ snapshots:
       form-data: 4.0.6
       hpagent: 1.2.0
       isomorphic-ws: 5.0.0(ws@8.23.4)
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       jsonpath-plus: 10.4.0
       node-fetch: 2.7.0
       openid-client: 6.8.8
@@ -18758,7 +18759,7 @@ snapshots:
   '@rollup/plugin-yaml@4.1.2(rollup@4.64.7)':
     dependencies:
       '@rollup/pluginutils': 5.4.0(rollup@4.64.7)
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       tosource: 2.0.0-alpha.3
     optionalDependencies:
       rollup: 4.64.7
@@ -19642,7 +19643,7 @@ snapshots:
       '@swagger-api/apidom-error': 1.11.6
       '@types/ramda': 0.30.2
       axios: 1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       ramda: 0.30.1
       ramda-adjunct: 5.1.0(ramda@0.30.1)
     optionalDependencies:
@@ -19848,7 +19849,7 @@ snapshots:
 
   '@ts-morph/common@0.25.0':
     dependencies:
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       path-browserify: 1.0.1
       tinyglobby: 0.2.17
 
@@ -20375,7 +20376,7 @@ snapshots:
       '@typescript-eslint/types': 8.71.2
       '@typescript-eslint/visitor-keys': 8.71.2
       debug: 4.4.3(supports-color@8.1.1)
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       semver: 7.8.5
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -20586,7 +20587,7 @@ snapshots:
 
   '@yarnpkg/parsers@3.1.0':
     dependencies:
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       tslib: 2.8.1
 
   abbrev@5.0.0: {}
@@ -21171,7 +21172,7 @@ snapshots:
     dependencies:
       balanced-match: 1.0.2
 
-  brace-expansion@5.1.4:
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -21706,7 +21707,7 @@ snapshots:
   cosmiconfig@8.3.6(typescript@5.9.3):
     dependencies:
       import-fresh: 3.3.1
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       parse-json: 5.2.0
       path-type: 4.0.0
     optionalDependencies:
@@ -22844,7 +22845,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       is-path-inside: 3.0.3
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       json-stable-stringify-without-jsonify: 1.0.1
       levn: 0.4.1
       lodash.merge: 4.6.2
@@ -23507,16 +23508,15 @@ snapshots:
     dependencies:
       foreground-child: 3.3.1
       jackspeak: 3.4.3
-      minimatch: 11.0.12
+      minimatch: 11.0.28
       minipass: 7.1.3
       package-json-from-dist: 1.0.1
       path-scurry: 1.11.1
 
-  glob@14.0.9:
+  glob@15.0.17:
     dependencies:
-      minimatch: 11.0.12
-      minipass: 7.1.3
-      path-scurry: 3.0.3
+      minimatch: 11.0.28
+      path-scurry: 4.1.6
 
   glob@7.2.3:
     dependencies:
@@ -24491,7 +24491,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.4.0
       deepmerge: 4.3.1
-      glob: 14.0.9
+      glob: 15.0.17
       graceful-fs: 4.2.11
       jest-circus: 30.5.2(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
       jest-docblock: 30.5.0
@@ -24522,7 +24522,7 @@ snapshots:
       chalk: 4.1.2
       ci-info: 4.4.0
       deepmerge: 4.3.1
-      glob: 14.0.9
+      glob: 15.0.17
       graceful-fs: 4.2.11
       jest-circus: 30.5.2(babel-plugin-macros@3.1.0)(supports-color@8.1.1)
       jest-docblock: 30.5.0
@@ -24682,7 +24682,7 @@ snapshots:
       cjs-module-lexer: 2.3.0
       collect-v8-coverage: 1.0.3
       es-module-lexer: 2.3.2
-      glob: 14.0.9
+      glob: 15.0.17
       graceful-fs: 4.2.11
       jest-haste-map: 30.5.1
       jest-message-util: 30.5.1
@@ -24809,16 +24809,16 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@3.15.2:
+  js-yaml@3.15.3:
     dependencies:
       argparse: 1.0.10
       esprima: 4.0.1
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.5.0:
+  js-yaml@5.6.1:
     dependencies:
       argparse: 3.0.3
 
@@ -25788,10 +25788,10 @@ snapshots:
 
   minimalistic-crypto-utils@1.0.1: {}
 
-  minimatch@11.0.12:
+  minimatch@11.0.28:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.4
+      '@isaacs/nonrecursive-glob-match': 1.1.13
+      brace-expansion: 5.1.6
 
   minimatch@3.1.5:
     dependencies:
@@ -26050,7 +26050,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.5
-      tar: 8.1.5
+      tar: 8.2.3
       tinyglobby: 0.2.17
       undici: 8.12.3
       which: 7.0.0
@@ -26478,10 +26478,7 @@ snapshots:
       lru-cache: 10.4.3
       minipass: 7.1.3
 
-  path-scurry@3.0.3:
-    dependencies:
-      lru-cache: 11.5.3
-      minipass: 7.1.3
+  path-scurry@4.1.6: {}
 
   path-to-regexp@0.1.13: {}
 
@@ -27502,7 +27499,7 @@ snapshots:
   read-yaml-file@1.1.0:
     dependencies:
       graceful-fs: 4.2.11
-      js-yaml: 3.15.2
+      js-yaml: 3.15.3
       pify: 4.0.1
       strip-bom: 3.0.0
 
@@ -28482,7 +28479,7 @@ snapshots:
       '@swaggerexpert/cookie': 2.0.2
       deepmerge: 4.3.1
       fast-json-patch: 3.1.1
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       neotraverse: 1.0.1
       node-abort-controller: 3.1.1
       openapi-path-templating: 2.2.1
@@ -28529,7 +28526,7 @@ snapshots:
       ieee754: 1.2.1
       immutable: 5.1.9
       js-file-download: 0.4.12
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       lodash: 4.18.1
       prop-types: 15.8.1
       randexp: 0.5.3
@@ -28622,7 +28619,7 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  tar@8.1.5: {}
+  tar@8.2.3: {}
 
   tarn@3.1.2: {}
 
@@ -28661,7 +28658,7 @@ snapshots:
     dependencies:
       '@istanbuljs/schema': 0.1.6
       glob: 10.5.0
-      minimatch: 11.0.12
+      minimatch: 11.0.28
 
   text-decoder@1.2.7:
     dependencies:
@@ -28814,7 +28811,7 @@ snapshots:
     dependencies:
       '@types/json-schema': 7.0.15
       commander: 14.0.3
-      glob: 14.0.9
+      glob: 15.0.17
       json5: 2.2.3
       normalize-path: 3.0.0
       safe-stable-stringify: 2.5.0
@@ -29487,7 +29484,7 @@ snapshots:
 
   yml-loader@2.1.0:
     dependencies:
-      js-yaml: 3.15.2
+      js-yaml: 3.15.3
       loader-utils: 1.4.2
 
   yn@4.0.0: {}
